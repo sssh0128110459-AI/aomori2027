@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 冬季日本旅手帳｜神戶・大阪・青森 9D8N</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Serif TC, Noto Sans TC, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for crisp editorial icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F9F8F6',
+            ink: '#1C1917',
+            muted: '#57534E',
+            hairline: '#E7E5E4',
+            kobe: '#2B4C65',
+            osaka: '#B4532A',
+            aomori: '#1E3A5F',
+            lantern: '#C68B2C',
+          },
+          fontFamily: {
+            serif: ['"Noto Serif TC"', 'serif'],
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F9F8F6;
+      color: #1C1917;
+      font-family: 'Noto Sans TC', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hide scrollbar for horizontal pill bars while allowing smooth scroll */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Subtle editorial card elevation */
+    .editorial-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E7E5E4;
+      border-radius: 14px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .editorial-card:hover {
+      border-color: #D6D3D1;
+      box-shadow: 0 8px 24px -8px rgba(28, 25, 23, 0.08);
+    }
+
+    /* Event row subtle card with watermark support */
+    .event-item-card {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FFFFFF 0%, #FCFBF9 100%);
+      border: 1px solid #ECEAE6;
+      border-radius: 12px;
+      transition: border-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+    }
+    .event-item-card:hover {
+      border-color: #D6D3D1;
+      box-shadow: 0 4px 14px -4px rgba(28, 25, 23, 0.06);
+    }
+
+    /* Custom checkbox styling */
+    .custom-check:checked + label .check-box {
+      background-color: #1C1917;
+      border-color: #1C1917;
+      color: #FFFFFF;
+    }
+    .custom-check:checked + label .check-text {
+      text-decoration: line-through;
+      color: #A8A29E;
+    }
+
+    /* Tab transition */
+    .tab-panel {
+      animation: fadeSlideIn 0.25s ease-out;
+    }
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-14 selection:bg-stone-800 selection:text-white">
+
+  <!-- Main Container (Optimized for both Desktop & Notion Embed) -->
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-10">
+
+    <!-- Editorial Header -->
+    <header class="border-b border-hairline pb-6 mb-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div class="inline-flex items-center gap-2 text-xs font-mono tracking-widest uppercase text-muted bg-stone-200/60 px-3 py-1 rounded-full">
+          <span>FINAL ARCHIVE</span>
+          <span>•</span>
+          <span>2027.02.06 — 02.14</span>
+        </div>
+        <div class="flex items-center gap-1.5 text-xs font-mono text-muted">
+          <span class="inline-block w-2 h-2 rounded-full bg-kobe"></span>KOBE
+          <span class="mx-1 text-stone-300">/</span>
+          <span class="inline-block w-2 h-2 rounded-full bg-osaka"></span>OSAKA
+          <span class="mx-1 text-stone-300">/</span>
+          <span class="inline-block w-2 h-2 rounded-full bg-aomori"></span>AOMORI
+        </div>
+      </div>
+
+      <h1 class="font-serif text-2xl sm:text-4xl font-bold tracking-tight text-ink leading-snug">
+        關西港灣與津輕雪國攝影紀行
+      </h1>
+      <p class="mt-2 text-sm sm:text-base text-muted leading-relaxed">
+        9 天 8 夜定案手冊｜神戶建築與攝影書巡禮、大阪海遊館街拍、青森弘前雪燈籠、津輕暖爐列車與八甲田樹冰
+      </p>
+
+      <!-- Route Flow Ribbon (Updated with Confirmed Hotels) -->
+      <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3">
+        <div class="bg-white border border-hairline rounded-xl px-3.5 py-2.5 flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-kobe font-semibold block">02/06–02/09 • 連住 3 晚</span>
+            <span class="font-serif font-semibold text-sm sm:text-base text-ink">神戶 BRENZA HOTEL</span>
+          </div>
+          <i class="fa-solid fa-compass text-kobe/70 text-sm"></i>
+        </div>
+        <div class="bg-white border border-hairline rounded-xl px-3.5 py-2.5 flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-osaka font-semibold block">02/09–02/10 • 住 1 晚</span>
+            <span class="font-serif font-semibold text-sm sm:text-base text-ink">大阪 KKR 飯店</span>
+          </div>
+          <i class="fa-solid fa-camera-retro text-osaka/70 text-sm"></i>
+        </div>
+        <div class="bg-white border border-hairline rounded-xl px-3.5 py-2.5 flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-aomori font-semibold block">02/10–02/14 • 連住 4 晚</span>
+            <span class="font-serif font-semibold text-sm sm:text-base text-ink">露櫻酒店青森站前店</span>
+          </div>
+          <i class="fa-regular fa-snowflake text-aomori/70 text-sm"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sticky Navigation Tabs (5 Tabs) -->
+    <nav class="sticky top-2 z-30 bg-paper/90 backdrop-blur-md border border-hairline rounded-2xl p-1.5 mb-7 shadow-sm">
+      <div class="grid grid-cols-5 gap-1 text-center">
+        <button onclick="switchTab('overview')" id="tab-overview" class="nav-btn py-2.5 px-1 sm:px-2 rounded-xl text-[11px] sm:text-sm font-medium transition-all flex items-center justify-center gap-1 sm:gap-1.5 bg-ink text-white shadow-sm">
+          <i class="fa-regular fa-map"></i>
+          <span>總覽</span>
+        </button>
+        <button onclick="switchTab('itinerary')" id="tab-itinerary" class="nav-btn py-2.5 px-1 sm:px-2 rounded-xl text-[11px] sm:text-sm font-medium text-muted hover:text-ink transition-all flex items-center justify-center gap-1 sm:gap-1.5">
+          <i class="fa-regular fa-calendar-check"></i>
+          <span>每日行程</span>
+        </button>
+        <button onclick="switchTab('bookings')" id="tab-bookings" class="nav-btn py-2.5 px-1 sm:px-2 rounded-xl text-[11px] sm:text-sm font-medium text-muted hover:text-ink transition-all flex items-center justify-center gap-1 sm:gap-1.5">
+          <i class="fa-solid fa-ticket"></i>
+          <span>預訂網址</span>
+        </button>
+        <button onclick="switchTab('packing')" id="tab-packing" class="nav-btn py-2.5 px-1 sm:px-2 rounded-xl text-[11px] sm:text-sm font-medium text-muted hover:text-ink transition-all flex items-center justify-center gap-1 sm:gap-1.5">
+          <i class="fa-solid fa-suitcase-rolling"></i>
+          <span>攜帶清單</span>
+        </button>
+        <button onclick="switchTab('tools')" id="tab-tools" class="nav-btn py-2.5 px-1 sm:px-2 rounded-xl text-[11px] sm:text-sm font-medium text-muted hover:text-ink transition-all flex items-center justify-center gap-1 sm:gap-1.5">
+          <i class="fa-solid fa-utensils"></i>
+          <span>美食工具</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ==================== TAB 1: OVERVIEW ==================== -->
+    <section id="panel-overview" class="tab-panel space-y-8">
+
+      <!-- Flights Section -->
+      <div>
+        <div class="flex items-center justify-between mb-3.5">
+          <h2 class="font-serif text-lg sm:text-xl font-bold flex items-center gap-2">
+            <span class="w-1.5 h-5 bg-ink rounded-full"></span>
+            航班資訊 Flight Schedule
+          </h2>
+          <span class="text-xs font-mono text-muted">3 SEGMENTS</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+          <!-- Flight 1 -->
+          <div class="editorial-card p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="px-2 py-0.5 rounded bg-kobe/10 text-kobe font-semibold">去程 • 國際線</span>
+                <span class="text-muted">2027/02/06 (六)</span>
+              </div>
+              <div class="flex items-baseline justify-between my-2">
+                <div>
+                  <div class="font-mono text-xl font-semibold text-ink">14:40</div>
+                  <div class="text-xs text-muted">TPE 桃園 T1</div>
+                </div>
+                <div class="flex flex-col items-center px-2">
+                  <span class="text-[11px] font-mono text-kobe font-medium">IT212</span>
+                  <div class="w-14 h-[1px] bg-stone-300 my-1 relative">
+                    <i class="fa-solid fa-plane text-[10px] text-kobe absolute -top-[4px] left-1/2 -translate-x-1/2 bg-white px-1"></i>
+                  </div>
+                  <span class="text-[10px] text-muted">台灣虎航</span>
+                </div>
+                <div class="text-right">
+                  <div class="font-mono text-xl font-semibold text-ink">17:55</div>
+                  <div class="text-xs text-muted">KIX 關西 T1</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-hairline text-xs text-muted space-y-1">
+              <div class="flex justify-between font-mono">
+                <span>代號: <strong class="text-ink">I42WTV</strong></span>
+                <span>座位: <strong class="text-ink">2F</strong></span>
+              </div>
+              <div class="text-[11px] text-stone-500">含 20kg 託運＋優先行李；出關搭 19:15 利木津巴士往神戶三宮</div>
+            </div>
+          </div>
+
+          <!-- Flight 2 -->
+          <div class="editorial-card p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="px-2 py-0.5 rounded bg-osaka/10 text-osaka font-semibold">中段 • 國內線</span>
+                <span class="text-muted">2027/02/10 (三)</span>
+              </div>
+              <div class="flex items-baseline justify-between my-2">
+                <div>
+                  <div class="font-mono text-xl font-semibold text-ink">18:35</div>
+                  <div class="text-xs text-muted">ITM 大阪伊丹</div>
+                </div>
+                <div class="flex flex-col items-center px-2">
+                  <span class="text-[11px] font-mono text-osaka font-medium">NH1855</span>
+                  <div class="w-14 h-[1px] bg-stone-300 my-1 relative">
+                    <i class="fa-solid fa-plane text-[10px] text-osaka absolute -top-[4px] left-1/2 -translate-x-1/2 bg-white px-1"></i>
+                  </div>
+                  <span class="text-[10px] text-muted">ANA 全日空</span>
+                </div>
+                <div class="text-right">
+                  <div class="font-mono text-xl font-semibold text-ink">20:15</div>
+                  <div class="text-xs text-muted">AOJ 青森機場</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-hairline text-xs text-muted space-y-1">
+              <div class="text-[11px] text-amber-800 bg-amber-50 px-2 py-1 rounded">
+                <i class="fa-solid fa-triangle-exclamation mr-1"></i>當日末班機，伊丹機場先墊胃；備用鋰電池與行動電源嚴禁託運
+              </div>
+            </div>
+          </div>
+
+          <!-- Flight 3 -->
+          <div class="editorial-card p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="px-2 py-0.5 rounded bg-aomori/10 text-aomori font-semibold">返程 • 國際線</span>
+                <span class="text-muted">2027/02/14 (日)</span>
+              </div>
+              <div class="flex items-baseline justify-between my-2">
+                <div>
+                  <div class="font-mono text-xl font-semibold text-ink">15:30</div>
+                  <div class="text-xs text-muted">AOJ 青森機場</div>
+                </div>
+                <div class="flex flex-col items-center px-2">
+                  <span class="text-[11px] font-mono text-aomori font-medium">BR121</span>
+                  <div class="w-14 h-[1px] bg-stone-300 my-1 relative">
+                    <i class="fa-solid fa-plane text-[10px] text-aomori absolute -top-[4px] left-1/2 -translate-x-1/2 bg-white px-1"></i>
+                  </div>
+                  <span class="text-[10px] text-muted">長榮航空</span>
+                </div>
+                <div class="text-right">
+                  <div class="font-mono text-xl font-semibold text-ink">19:00</div>
+                  <div class="text-xs text-muted">TPE 桃園 T2</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-hairline text-xs text-muted space-y-1">
+              <div class="text-[11px] text-stone-500">12:20 青森站前 3 號站牌搭聯絡巴士，13:00 抵達報到</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accommodations Section (Updated with Exact Agoda Bookings) -->
+      <div>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5">
+          <h2 class="font-serif text-lg sm:text-xl font-bold flex items-center gap-2">
+            <span class="w-1.5 h-5 bg-ink rounded-full"></span>
+            已確認住宿明細 Confirmed Stays (8 晚)
+          </h2>
+          <span class="text-xs font-mono text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+            <i class="fa-solid fa-circle-check mr-1"></i>舊重疊訂單皆已取消
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+          <!-- Stay 1: BRENZA HOTEL -->
+          <div class="editorial-card p-4 border-l-4 border-l-kobe flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-kobe font-semibold mb-1">
+                <span>02/06 (六) – 02/09 (二)</span>
+                <span>連住 3 晚</span>
+              </div>
+              <h3 class="font-serif font-bold text-base text-ink">BRENZA HOTEL（ブレンザホテル）</h3>
+              <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-stone-100 text-ink">Agoda #1806885510</span>
+                <span class="px-2 py-0.5 rounded bg-kobe/10 text-kobe font-semibold">¥26,972</span>
+              </div>
+              <p class="text-xs text-muted mt-2 leading-relaxed">
+                高級單人房－禁菸（連住不每日打掃）。神戶市中央區雲井通 6-1-1（JR 三之宮站東口步行 2 分鐘，Mint Kobe 旁，利木津巴士下車即達）。
+              </p>
+              <div class="mt-2 text-[11px] text-amber-800 bg-amber-50/90 border border-amber-200/70 px-2.5 py-1.5 rounded-lg leading-snug">
+                <i class="fa-solid fa-helmet-safety mr-1"></i>2026/10–2027/03 Mint Kobe 東側路口 22:00–06:00 夜間下水道施工，深夜回飯店留意臨時引導通道。
+              </div>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-hairline flex items-center justify-between gap-2">
+              <span class="text-[11px] font-mono text-stone-500">2027/02/03 扣款</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=BRENZA+HOTEL+Kobe+Sannomiya" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-kobe hover:underline shrink-0">
+                Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Stay 2: KKR Hotel Osaka -->
+          <div class="editorial-card p-4 border-l-4 border-l-osaka flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-osaka font-semibold mb-1">
+                <span>02/09 (二) – 02/10 (三)</span>
+                <span>住 1 晚</span>
+              </div>
+              <h3 class="font-serif font-bold text-base text-ink">大阪 KKR 飯店（KKR Hotel Osaka）</h3>
+              <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-stone-100 text-ink">Agoda #1783283906</span>
+                <span class="px-2 py-0.5 rounded bg-osaka/10 text-osaka font-semibold">USD 96.31</span>
+              </div>
+              <p class="text-xs text-muted mt-2 leading-relaxed">
+                單人房－禁菸（備註高樓層、大床、大阪城景觀）。大阪市中央區馬場町 2-24（鄰近大阪城公園／森之宮站）。
+              </p>
+              <div class="mt-2 text-[11px] text-stone-600 bg-stone-100/80 px-2.5 py-1.5 rounded-lg leading-snug">
+                Day 5 早上退房後可先寄放行李，逛完大阪海遊館再回來領行李去伊丹機場。
+              </div>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-hairline flex items-center justify-between gap-2">
+              <span class="text-[11px] font-mono text-stone-500">2027/02/03 扣款</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=KKR+Hotel+Osaka" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-osaka hover:underline shrink-0">
+                Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Stay 3: Hotel Route Inn Aomori Ekimae -->
+          <div class="editorial-card p-4 border-l-4 border-l-aomori flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-aomori font-semibold mb-1">
+                <span>02/10 (三) – 02/14 (日)</span>
+                <span>連住 4 晚</span>
+              </div>
+              <h3 class="font-serif font-bold text-base text-ink">露櫻酒店青森站前店</h3>
+              <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-[11px] font-mono">
+                <span class="px-2 py-0.5 rounded bg-stone-100 text-ink">Agoda #1781644448</span>
+                <span class="px-2 py-0.5 rounded bg-aomori/10 text-aomori font-semibold">¥33,020</span>
+              </div>
+              <p class="text-xs text-muted mt-2 leading-relaxed">
+                Small Single Room（已備註需求禁菸房、高樓層、大床）。青森市新町 1-1-24（JR 青森站前步行 1–2 分鐘，機場巴士站牌就在門口）。
+              </p>
+              <div class="mt-2 text-[11px] text-aomori bg-blue-50/90 border border-blue-200/70 px-2.5 py-1.5 rounded-lg leading-snug">
+                <i class="fa-solid fa-hot-tub-person mr-1"></i>含免費自助早餐＋館內大浴場（原重疊之 Hotel Aomori 備案已確認取消）。
+              </div>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-hairline flex items-center justify-between gap-2">
+              <span class="text-[11px] font-mono text-stone-500">2027/02/07 扣款</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Route+Inn+Aomori+Ekimae" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-aomori hover:underline shrink-0">
+                Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Daily Quick Matrix -->
+      <div>
+        <div class="flex items-center justify-between mb-3.5">
+          <h2 class="font-serif text-lg sm:text-xl font-bold flex items-center gap-2">
+            <span class="w-1.5 h-5 bg-ink rounded-full"></span>
+            9 日行程快覽 Quick Matrix
+          </h2>
+          <span class="text-xs text-muted">點擊任一天可直接跳轉詳細時間軸</span>
+        </div>
+
+        <div class="editorial-card divide-y divide-hairline overflow-hidden" id="overview-matrix">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: ITINERARY ==================== -->
+    <section id="panel-itinerary" class="tab-panel hidden space-y-5">
+
+      <!-- Day Selector Pills & Controls -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" id="day-pills">
+          <!-- Day buttons populated via JS -->
+        </div>
+        <div class="flex items-center gap-2 shrink-0 self-end sm:self-auto">
+          <button onclick="toggleAllDays(true)" class="text-xs font-medium px-3 py-1.5 rounded-lg border border-hairline bg-white hover:bg-stone-100 text-ink transition">
+            全部展開
+          </button>
+          <button onclick="toggleAllDays(false)" class="text-xs font-medium px-3 py-1.5 rounded-lg border border-hairline bg-white hover:bg-stone-100 text-muted transition">
+            全部收合
+          </button>
+        </div>
+      </div>
+
+      <!-- Timeline Cards Container -->
+      <div id="itinerary-container" class="space-y-5">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: BOOKINGS & OFFICIAL LINKS ==================== -->
+    <section id="panel-bookings" class="tab-panel hidden space-y-5">
+
+      <!-- Category Filter Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white border border-hairline rounded-2xl p-3.5">
+        <div class="flex flex-wrap items-center gap-1.5" id="booking-filters">
+          <button onclick="filterBookings('all')" data-filter="all" class="booking-pill px-3 py-1.5 rounded-full text-xs font-medium bg-ink text-white transition">
+            全部預訂項目 (17)
+          </button>
+          <button onclick="filterBookings('flight')" data-filter="flight" class="booking-pill px-3 py-1.5 rounded-full text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">
+            <i class="fa-solid fa-plane mr-1"></i>機票航班
+          </button>
+          <button onclick="filterBookings('transport')" data-filter="transport" class="booking-pill px-3 py-1.5 rounded-full text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">
+            <i class="fa-solid fa-train-subway mr-1"></i>車票巴士
+          </button>
+          <button onclick="filterBookings('dining')" data-filter="dining" class="booking-pill px-3 py-1.5 rounded-full text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">
+            <i class="fa-solid fa-utensils mr-1"></i>必訂餐廳
+          </button>
+          <button onclick="filterBookings('ticket')" data-filter="ticket" class="booking-pill px-3 py-1.5 rounded-full text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">
+            <i class="fa-solid fa-ticket mr-1"></i>景點門票
+          </button>
+          <button onclick="filterBookings('digital')" data-filter="digital" class="booking-pill px-3 py-1.5 rounded-full text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">
+            <i class="fa-solid fa-globe mr-1"></i>入境/網路/保險
+          </button>
+        </div>
+      </div>
+
+      <!-- Bookings Grid -->
+      <div id="bookings-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: DETAILED PACKING CHECKLIST ==================== -->
+    <section id="panel-packing" class="tab-panel hidden space-y-5">
+
+      <!-- Progress Header & Search / Filter Controls -->
+      <div class="editorial-card p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="font-serif text-lg sm:text-xl font-bold flex items-center gap-2">
+              <i class="fa-solid fa-suitcase-rolling text-ink"></i>
+              冬季關西＋青森雪國攜帶物品總清單
+            </h2>
+            <p class="text-xs text-muted mt-0.5">
+              針對 2 月神戶 (3–9°C) 與青森暴風雪 (-6–1°C) 溫差、Fuji X-E5 攝影與蘋果生態系專屬配置（自動儲存勾選狀態）
+            </p>
+          </div>
+          <div class="flex items-center gap-3 shrink-0 self-end sm:self-center">
+            <div class="text-right">
+              <span id="packing-progress-text" class="font-mono text-base font-bold text-ink">0 / 0</span>
+              <span id="packing-progress-pct" class="block font-mono text-[11px] text-muted">0% READY</span>
+            </div>
+            <button onclick="exportPackingList()" class="text-xs font-medium px-3 py-2 rounded-xl border border-hairline bg-paper hover:bg-stone-200/70 text-ink transition flex items-center gap-1.5">
+              <i class="fa-regular fa-copy"></i>
+              <span id="export-btn-label">複製清單</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Visual Progress Bar -->
+        <div class="w-full h-2 bg-stone-200/80 rounded-full overflow-hidden">
+          <div id="packing-progress-bar" class="h-full bg-ink transition-all duration-300" style="width: 0%"></div>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+          <div class="relative flex-1">
+            <i class="fa-solid fa-magnifying-glass text-xs text-muted absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input type="text" id="packing-search" placeholder="搜尋物品關鍵字（例如：電池、冰爪、暖暖包、eSIM、Agoda）..." class="w-full pl-9 pr-3 py-2 text-xs sm:text-sm bg-paper border border-hairline rounded-xl focus:outline-none focus:border-ink" oninput="renderPackingList()" />
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="setPackingFilter('all')" id="pack-filter-all" class="pack-filter-btn px-3 py-2 rounded-xl text-xs font-medium bg-ink text-white transition">全部</button>
+            <button onclick="setPackingFilter('unchecked')" id="pack-filter-unchecked" class="pack-filter-btn px-3 py-2 rounded-xl text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">未準備</button>
+            <button onclick="setPackingFilter('checked')" id="pack-filter-checked" class="pack-filter-btn px-3 py-2 rounded-xl text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">已打包</button>
+            <button onclick="resetPackingChecklist()" class="px-2.5 py-2 rounded-xl text-xs text-muted hover:text-rose-600 transition" title="重置所有勾選">
+              <i class="fa-solid fa-rotate-left"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Packing Categories Accordion Container -->
+      <div id="packing-container" class="space-y-4">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: CURATED DINING & TOOLS ==================== -->
+    <section id="panel-tools" class="tab-panel hidden space-y-6">
+
+      <!-- Currency Converter -->
+      <div class="editorial-card p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h2 class="font-serif text-lg font-bold flex items-center gap-2">
+            <i class="fa-solid fa-yen-sign text-lantern"></i>
+            日幣即時換算器 JPY ↔ TWD
+          </h2>
+          <div class="flex items-center gap-1.5 text-xs font-mono text-muted">
+            <span>匯率設定: 1 JPY =</span>
+            <input type="number" id="exchange-rate" value="0.215" step="0.001" class="w-20 px-2 py-1 border border-hairline rounded-lg text-ink font-semibold text-right focus:outline-none focus:border-ink" oninput="convertCurrency('jpy')" />
+            <span>TWD</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+          <div class="bg-paper border border-hairline rounded-xl p-3.5">
+            <label class="block text-[11px] font-mono uppercase tracking-wider text-muted mb-1">日幣金額 (JPY ¥)</label>
+            <input type="number" id="jpy-input" value="10000" placeholder="輸入日幣..." class="w-full bg-transparent font-mono text-2xl font-bold text-ink focus:outline-none" oninput="convertCurrency('jpy')" />
+          </div>
+          <div class="bg-paper border border-hairline rounded-xl p-3.5">
+            <label class="block text-[11px] font-mono uppercase tracking-wider text-muted mb-1">約合新台幣 (TWD NT$)</label>
+            <input type="number" id="twd-input" value="2150" placeholder="輸入台幣..." class="w-full bg-transparent font-mono text-2xl font-bold text-kobe focus:outline-none" oninput="convertCurrency('twd')" />
+          </div>
+        </div>
+
+        <!-- Quick Tap Preset Buttons -->
+        <div class="mt-3 flex flex-wrap items-center gap-1.5">
+          <span class="text-xs text-muted mr-1">常用金額：</span>
+          <button onclick="setJpy(1050)" class="text-xs font-mono px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-ink transition">¥1,050 (姬路城套票)</button>
+          <button onclick="setJpy(1870)" class="text-xs font-mono px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-ink transition">¥1,870 (暖爐列車單程)</button>
+          <button onclick="setJpy(2200)" class="text-xs font-mono px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-ink transition">¥2,200 (八甲田纜車往返)</button>
+          <button onclick="setJpy(10000)" class="text-xs font-mono px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-ink transition">¥10,000</button>
+          <button onclick="setJpy(33020)" class="text-xs font-mono px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-stone-200 text-ink transition">¥33,020 (露櫻4晚)</button>
+        </div>
+      </div>
+
+      <!-- Critical Field Notes -->
+      <div class="editorial-card p-5 border-l-4 border-l-lantern">
+        <h2 class="font-serif text-lg font-bold mb-3 flex items-center gap-2">
+          <i class="fa-solid fa-bell text-lantern"></i>
+          雪國與行程現場關鍵提醒
+        </h2>
+        <ul class="space-y-2.5 text-sm text-stone-700 leading-relaxed">
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-800 shrink-0 mt-0.5">訂位</span>
+            <span><strong>兩大必訂晚餐</strong>：① Day 2 (2/7 週日 20:00) 神戶牛燒肉 <strong>Okatora / 石田屋</strong>；② Day 7 (2/12 週五 19:30) 青森海鮮名店 <strong>海坊廚（海坊厨）</strong>，出發前 2–4 週務必預約。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-blue-100 text-aomori shrink-0 mt-0.5">纜車</span>
+            <span><strong>Day 8 八甲田山樹冰纜車防撲空</strong>：冬季常因山頂強風臨時停駛（運休）。2/13 早上 09:30 吃古川市場海鮮丼時先用手機看八甲田纜車官網運行狀態；若遇停駛，立刻無縫改去車程 20 分鐘的「<strong>淺蟲溫泉＋鶴龜屋鮪魚丼</strong>」。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 shrink-0 mt-0.5">轉乘</span>
+            <span><strong>Day 3 明石轉乘 ＆ Day 7 五能線</strong>：JR 新快速不停舞子站，姬路回來要在「明石站」同月台換普通／快速列車；Day 7 往五所川原的五能線班次疏，09:52 準時從青森站出發。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-stone-200 text-ink shrink-0 mt-0.5">飛安</span>
+            <span><strong>國內線電池規範</strong>：Day 5 搭乘 ANA NH1855 飛青森時，相機備用鋰電池、行動電源<strong>嚴禁放入 20kg 託運行李</strong>，請全數放隨身登機包。</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Curated Dining & Photo Spots -->
+      <div class="space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-serif text-lg sm:text-xl font-bold flex items-center gap-2">
+            <span class="w-1.5 h-5 bg-ink rounded-full"></span>
+            精選美食與攝影選物地圖
+          </h2>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button onclick="filterCurated('all')" data-filter="all" class="curated-pill px-2.5 py-1 rounded-full text-xs font-medium bg-ink text-white transition">全部</button>
+            <button onclick="filterCurated('dining')" data-filter="dining" class="curated-pill px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">美食</button>
+            <button onclick="filterCurated('photo-book')" data-filter="photo-book" class="curated-pill px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-muted hover:text-ink transition">攝影/選物</button>
+            <button onclick="filterCurated('kobe')" data-filter="kobe" class="curated-pill px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-kobe transition">神戶</button>
+            <button onclick="filterCurated('osaka')" data-filter="osaka" class="curated-pill px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-osaka transition">大阪</button>
+            <button onclick="filterCurated('aomori')" data-filter="aomori" class="curated-pill px-2.5 py-1 rounded-full text-xs font-medium bg-stone-100 text-aomori transition">青森</button>
+          </div>
+        </div>
+
+        <div id="curated-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Editorial Footer -->
+    <footer class="mt-12 pt-6 border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted font-mono">
+      <span>2027.02.06 — 02.14 • KOBE / OSAKA / AOMORI</span>
+      <span>DESIGNED FOR NOTION EMBED & MOBILE FIELD USE</span>
+    </footer>
+  </div>
+
+  <script>
+    // ==================== 1. FINALIZED 9-DAY ITINERARY DATA ====================
+    const itineraryData = [
+      {
+        day: 1,
+        date: '02/06 (六)',
+        region: 'kobe',
+        regionLabel: '神戶三宮',
+        title: '抵達關西 ➔ 直奔神戶 BRENZA HOTEL・生田神社',
+        summary: '台灣虎航 IT212 抵達關西機場，利木津巴士直達三宮 Mint Kobe，入住後夜拍生田神社與三宮北側',
+        events: [
+          { time: '14:40', icon: 'plane', title: '桃園機場 T1 起飛（台灣虎航 IT212）', note: '訂位代號 I42WTV｜座位 2F｜含 20kg 託運＋優先行李', mapQuery: 'Taoyuan International Airport Terminal 1', tag: '航班' },
+          { time: '17:55', icon: 'plane', title: '抵達關西國際機場 T1 ＆ 通關領行李', note: '開啟日本 eSIM 網路，備妥 Visit Japan Web 入境與海關 QR Code（抓約 50–60 分鐘）', mapQuery: 'Kansai International Airport Terminal 1', tag: '入境' },
+          { time: '19:15', icon: 'bus', title: '搭乘神戶利木津巴士 ➔ 神戶三宮（Mint Kobe）', note: 'T1 一樓 6 號站牌售票機購票上車，車程約 65 分鐘（20:20 抵達），大行李放車底直達', mapQuery: 'Sannomiya Bus Terminal Kobe', tag: '巴士' },
+          { time: '20:25', icon: 'hotel', title: '入住神戶 BRENZA HOTEL（連住 3 晚）', note: 'Agoda #1806885510｜下車步行 2 分鐘即達（留意 Mint Kobe 東側路口 22:00–06:00 夜間施工引導通道）', mapQuery: 'BRENZA HOTEL Kobe Sannomiya', tag: '住宿' },
+          { time: '20:55', icon: 'torii', title: '生田神社夜參 ＆ 三宮北側街拍晚餐', note: '步行 6 分鐘順路看夜間生田神社與北野坂氛圍，晚餐於三宮拉麵或高架橋下居酒屋暖胃', mapQuery: 'Ikuta Shrine Kobe', tag: '街拍/晚餐' }
+        ]
+      },
+      {
+        day: 2,
+        date: '02/07 (日)',
+        region: 'kobe',
+        regionLabel: '神戶港灣',
+        title: '安藤忠雄美術館・THE BOOK END・神戶港塔・神戶牛',
+        summary: '清水模建築光影、攝影集專門店、美利堅公園港灣建築與晚間神戶牛燒肉',
+        events: [
+          { time: '09:30', icon: 'museum', title: '兵庫縣立美術館（安藤忠雄建築與青蘋果）', note: 'JR 三ノ宮搭神戶線往東 1 站至「JR 灘站」（3 分鐘），步行 10 分鐘拍清水模幾何光影、迴旋梯與海邊大青蛙（10:00 開館）', mapQuery: 'Hyogo Prefectural Museum of Art', tag: '建築攝影' },
+          { time: '12:00', icon: 'ramen', title: '元町商店街 ＆ 南京町中華街午餐', note: '從灘站搭 JR 回「元町站」（約 6 分鐘），逛拱廊老街並享用午餐', mapQuery: 'Kobe Motomachi Shopping Street', tag: '午餐' },
+          { time: '13:30', icon: 'book', title: 'THE BOOK END（神戶攝影集專門店）', note: '元町站往海邊步行 5 分鐘（海岸ビルヂング 302 室，11:00–18:00），慢逛精選攝影集與藝廊', mapQuery: 'THE BOOK END Kobe', tag: '攝影書店' },
+          { time: '15:30', icon: 'porttower', title: '神戶港塔 ＆ 美利堅公園港灣建築散步', note: '沿海岸通步行至美利堅公園拍 BE KOBE 地標、神戶海洋博物館白色網狀屋頂與港灣夕陽夜景', mapQuery: 'Kobe Port Tower', tag: '港灣建築' },
+          { time: '18:15', icon: 'bag', title: '舊居留地 ＆ 三宮商圈散步逛街', note: '從港灣散步回舊居留地與三宮中心街一帶欣賞歐風歷史建築夜間點燈', mapQuery: 'Kobe Former Foreign Settlement', tag: '街拍' },
+          { time: '20:00', icon: 'sake', title: '晚餐：神戶牛燒肉「Okatora（岡虎）」或「石田屋」', note: '三宮站北側大口享用神戶牛燒肉（務必提前線上預約 20:00 座位）', mapQuery: 'Kobe Beef Yakiniku Okatora Sannomiya', tag: '必吃預約' }
+        ]
+      },
+      {
+        day: 3,
+        date: '02/08 (一)',
+        region: 'kobe',
+        regionLabel: '姬路・明石・三宮',
+        title: '姬路城白鷺天守・明石海峽大橋・三宮選物店巡禮',
+        summary: '早上登國寶姬路城與好古園、午後走明石海峽大橋海上步道、傍晚回三宮逛 BEAMS 與 HUMAN MADE',
+        events: [
+          { time: '08:48', icon: 'train', title: 'JR 三ノ宮站 ➔ JR 姬路站（新快速）', note: '搭 JR 神戶線「新快速」（往姬路／播州赤穗方向），車程僅 38 分鐘（09:26 抵達）', mapQuery: 'JR Himeji Station', tag: 'JR移動' },
+          { time: '09:45', icon: 'castle', title: '姬路城（國寶白鷺城）＋ 好古園', note: '買「姬路城＋好古園共通券」（¥1,050）；天守閣需脫鞋，2 月木地板極冰務必穿厚襪', mapQuery: 'Himeji Castle', tag: '世界遺產' },
+          { time: '12:25', icon: 'seafood', title: '姬路午餐：穴子飯（星鰻飯）或姬路關東煮', note: '於御幸通商店街或車站周邊品嚐姬路名物', mapQuery: 'Miyuki Dori Shopping Street Himeji', tag: '午餐' },
+          { time: '13:48', icon: 'bridge', title: 'JR 姬路 ➔ 明石同月台轉車 ➔ 明石海峽大橋（舞子海上散步道）', note: '新快速至「明石站」換普通／快速 2 站至「JR 舞子站」，登上海面 47 公尺玻璃展望步道拍跨海吊橋鋼索', mapQuery: 'Maiko Marine Promenade', tag: '建築奇觀' },
+          { time: '16:30', icon: 'bag', title: '返回三宮逛街選物：HUMAN MADE KOBE ＆ BEAMS KOBE', note: '搭 JR 回三宮（20 分鐘），逛舊居留地 HUMAN MADE（19:00 關）與 BEAMS KOBE / BEAMS HOUSE MEN（20:00 關）', mapQuery: 'BEAMS KOBE', tag: '潮流選物' },
+          { time: '20:15', icon: 'ramen', title: 'Day 3 晚餐 ＆ 回飯店整理打包行李', note: '於三宮享用晚餐後回 BRENZA HOTEL 整理行李，準備明早退房移動至大阪', mapQuery: 'BRENZA HOTEL Kobe Sannomiya', tag: '晚餐' }
+        ]
+      },
+      {
+        day: 4,
+        date: '02/09 (二)',
+        region: 'osaka',
+        regionLabel: '兵庫 ➔ 大阪',
+        title: '兵庫大佛 ➔ 入住大阪 KKR 飯店・梅田心齋橋中崎町街拍',
+        summary: '退房順收兵庫大佛，中午進大阪入住大阪城旁 KKR 飯店，下午梅田／中崎町／心齋橋攝影街拍與書店巡禮',
+        events: [
+          { time: '08:45', icon: 'hotel', title: 'BRENZA HOTEL 退房 ＋ 寄放 20kg 大行李', note: '退房後將行李寄放櫃檯，兩手空空搭 JR 前往兵庫站', mapQuery: 'BRENZA HOTEL Kobe Sannomiya', tag: '退房' },
+          { time: '09:05', icon: 'buddha', title: '兵庫大佛（能福寺）', note: 'JR 三ノ宮往西 2 站至「JR 兵庫站」（4 分鐘），南口步行 10 分鐘參觀日本三大佛之一（早上順光人少）', mapQuery: 'Nofukuji Temple Hyogo Great Buddha', tag: '順路景點' },
+          { time: '10:30', icon: 'hotel', title: '回三宮取行李 ➔ 搭 JR 移動至大阪 KKR 飯店寄放行李', note: 'JR 新快速至大阪站轉環狀線至「森之宮站」或計程車前往大阪 KKR 飯店（Agoda #1783283906）先寄放行李', mapQuery: 'KKR Hotel Osaka', tag: '住宿' },
+          { time: '12:30', icon: 'camera', title: '中崎町復古巷弄街拍 ＆ 梅田書店巡禮', note: '用 Fuji X-E5 捕捉中崎町木造老屋、咖啡店與高架橋街景，順逛丸善＆淳久堂書店梅田店或梅田蔦屋書店', mapQuery: 'Nakazakicho Osaka', tag: '攝影街拍' },
+          { time: '15:30', icon: 'bag', title: '心齋橋 ＆ 美國村／難波街拍採買', note: '搭地鐵御堂筋線往南逛心齋橋選物店、二手相機店與道頓堀傍晚霓虹燈景', mapQuery: 'Shinsaibashi-Suji Shopping Street', tag: '逛街/街拍' },
+          { time: '19:00', icon: 'sake', title: '晚餐：大阪串炸或燒肉 ➔ 回大阪 KKR 飯店欣賞大阪城夜景', note: '享用道地大阪晚餐後回飯店辦理入住，高樓層可眺望夜間點燈的大阪城天守閣', mapQuery: 'KKR Hotel Osaka', tag: '晚餐/夜景' }
+        ]
+      },
+      {
+        day: 5,
+        date: '02/10 (三)',
+        region: 'aomori',
+        regionLabel: '大阪 ➔ 青森',
+        title: '大阪海遊館 ➔ ANA NH1855 直飛青森雪國',
+        summary: '早上逛天保山大阪海遊館，傍晚搭 ANA 晚班機飛往青森，入住露櫻酒店青森站前店並吃宵夜居酒屋',
+        events: [
+          { time: '09:15', icon: 'hotel', title: '大阪 KKR 飯店退房寄行李 ➔ 搭地鐵中央線直達「大阪港站」', note: '從森之宮站搭地鐵中央線免轉車直達「大阪港站」（約 20 分鐘），動線極順', mapQuery: 'Osakako Station', tag: '退房/地鐵' },
+          { time: '10:00', icon: 'whale', title: '大阪海遊館（天保山港灣區）', note: '建議提前線上預約 10:00 指定入場時段，從 8 樓海底隧道螺旋往下拍攝巨型鯨鯊與深海藍光水槽', mapQuery: 'Osaka Aquarium Kaiyukan', tag: '預約門票' },
+          { time: '13:00', icon: 'ramen', title: '天保山 / 梅田商圈午餐 ＋ 關西最後採買', note: '逛天保山 Market Place 或回梅田吃午餐、補齊藥妝伴手禮', mapQuery: 'Tempozan Marketplace', tag: '午餐/購物' },
+          { time: '16:15', icon: 'bus', title: '回 KKR 飯店取行李 ➔ 前往大阪伊丹機場（ITM）', note: '取行李後搭車至梅田利木津巴士站轉乘巴士（約 25–30 分鐘）或計程車直達伊丹機場', mapQuery: 'Osaka International Airport Itami', tag: '前往機場' },
+          { time: '17:20', icon: 'plane', title: '伊丹機場 ANA 報到託運 ＋ 機場內先吃晚餐墊胃', note: '辦理登機與 20kg 託運（相機備用鋰電池、行動電源務必隨身），建議在機場內先吃飽墊胃', mapQuery: 'Osaka Itami Airport ANA Check-in', tag: '飛安提醒' },
+          { time: '18:35', icon: 'plane', title: '搭乘 ANA NH1855（大阪伊丹 ITM ➔ 青森機場 AOJ）', note: '飛行 1 小時 40 分鐘，20:15 抵達青森機場（當日末班機）', mapQuery: 'Aomori Airport', tag: '國內線' },
+          { time: '20:45', icon: 'bus', title: '搭乘青森機場聯絡巴士直達 JR 青森站前', note: '末班聯絡巴士會配合 NH1855 降落發車，車程約 35 分鐘直達站前（21:20 抵達）', mapQuery: 'Aomori Station', tag: '雪地巴士' },
+          { time: '21:30', icon: 'sake', title: '入住露櫻酒店青森站前店 ＋ 站前宵夜居酒屋「ほいど家」', note: 'Agoda #1781644448（連住 4 晚）；放好行李步行 4 分鐘至站前海鮮居酒屋吃宵夜，回來泡大浴場', mapQuery: 'Hotel Route Inn Aomori Ekimae', tag: '住宿/宵夜' }
+        ]
+      },
+      {
+        day: 6,
+        date: '02/11 (四)',
+        region: 'aomori',
+        regionLabel: '弘前雪燈籠祭',
+        title: '弘前城雪化粧天守・蘋果派・弘前城雪燈籠祭',
+        summary: '適逢日本建國紀念日國定假日，白天拍覆雪天守與明治洋館、17:00 賞數百座雪燈籠夜間點燈',
+        events: [
+          { time: '09:05', icon: 'train', title: 'JR 青森站 ➔ JR 弘前站（奧羽本線）', note: '車程約 40 分鐘，可直接刷手機 ICOCA 進站', mapQuery: 'JR Hirosaki Station', tag: 'JR移動' },
+          { time: '09:55', icon: 'snowcastle', title: '弘前城 ＆ 弘前公園（雪化粧天守閣）', note: '搭「土手町循環 100 円巴士」至「市役所前」，拍覆雪天守、下乘橋與結冰護城河', mapQuery: 'Hirosaki Castle', tag: '冬季限定' },
+          { time: '12:25', icon: 'apple', title: '弘前午餐 ＋ 藤田紀念庭園「大正浪漫喫茶室」蘋果派', note: '追手門周邊吃午餐，下午至洋風玻璃屋內品嚐現烤弘前蘋果派（建議先抽號碼牌）', mapQuery: 'Taisho Roman Tea Room Hirosaki', tag: '甜點巡禮' },
+          { time: '14:45', icon: 'camera', title: '弘前明治大正洋館建築群街拍', note: '步行順拍「舊弘前市立圖書館」、「舊東奧義塾外人教師館」等復古西洋建築與積雪街道', mapQuery: 'Former Hirosaki City Library', tag: '街拍' },
+          { time: '17:00', icon: 'lantern', title: '弘前公園「弘前城雪燈籠祭」夜間點燈', note: '日落點亮數百座手工雪燈籠、迷你雪屋與蓮花池冰雕投影（國定假日人潮多，建議 18:15 提早往車站移動）', mapQuery: 'Hirosaki Park', tag: '祭典亮點' },
+          { time: '19:15', icon: 'sake', title: 'JR 弘前站 ➔ 返回青森晚餐「焼肉南大門」或津輕料理', note: '搭 JR 奧羽本線返回青森站前享用燒肉或鄉土料理，回飯店泡大浴場', mapQuery: 'Yakiniku Nandaimon Aomori', tag: '晚餐' }
+        ]
+      },
+      {
+        day: 7,
+        date: '02/12 (五)',
+        region: 'aomori',
+        regionLabel: '五所川原・青森',
+        title: '津輕暖爐列車・立佞武多・BOOKOFF・必吃「海坊廚」',
+        summary: '搭昭和達摩煤炭暖爐列車烤魷魚配地酒、看 23 公尺巨型睡魔、傍晚 BOOKOFF 挖寶，晚上預約海坊廚',
+        events: [
+          { time: '09:52', icon: 'train', title: 'JR 青森站出發 ➔ 川部轉五能線 ➔ JR 五所川原站', note: '總車程約 1 小時 12 分鐘（11:04 抵達，IC 卡 ¥1,040）；五能線班次疏請準時出發', mapQuery: 'JR Goshogawara Station', tag: '準時提醒' },
+          { time: '11:10', icon: 'stove', title: '津輕五所川原站購票 ＋ 昭和懷舊硬票拍照', note: '出站走到隔壁私鐵「津輕五所川原站」現場購買一般乘車券（¥870）＋暖爐列車券（¥1,000），全車自由席提早排隊', mapQuery: 'Tsugaru-Goshogawara Station', tag: '現場購票' },
+          { time: '12:00', icon: 'stove', title: '搭乘冬季限定「津輕鐵道暖爐列車」往返津輕中里', note: '12:00 發 ➔ 12:44 到津輕中里（原車停留 53 分）➔ 13:37 發 ➔ 14:21 返抵；車上達摩煤炭暖爐現烤魷魚配青森地酒', mapQuery: 'Tsugaru-Nakasato Station', tag: '夢幻體驗' },
+          { time: '14:25', icon: 'nebuta', title: '立佞武多之館（五所川原）', note: '車站步行 5 分鐘，近距離仰望高達 23 公尺（約 7 層樓高）的巨型立體睡魔燈籠（營業至 17:00）', mapQuery: 'Tachineputa Museum Goshogawara', tag: '震撼工藝' },
+          { time: '16:15', icon: 'train', title: 'JR 五所川原站 ➔ 返回青森市區', note: '搭 JR 五能線至川部站轉奧羽本線返回青森站（約 17:30 抵達）', mapQuery: 'Aomori Station', tag: 'JR移動' },
+          { time: '17:45', icon: 'book', title: 'BOOKOFF 青森店挖寶（絕版攝影集・寫真集・模型）', note: '從青森站搭計程車約 8–10 分鐘前往挖寶，逛完直接搭車去本町餐廳不走回頭路', mapQuery: 'BOOKOFF Aomori', tag: '二手尋寶' },
+          { time: '19:30', icon: 'seafood', title: '必吃晚餐：本町海鮮居酒屋「海坊廚（海坊厨）」', note: '大啖現撈陸奧灣超浮誇刺身拼盤與津輕清酒（極熱門名店，務必提前 2–4 週預約 19:30 座位！）', mapQuery: 'Umibouzu Aomori Honcho', tag: '必吃預約' }
+        ]
+      },
+      {
+        day: 8,
+        date: '02/13 (六)',
+        region: 'aomori',
+        regionLabel: '八甲田山・青森',
+        title: '古川市場海鮮丼・睡魔之家・八甲田山樹冰纜車・大西拉麵',
+        summary: '早市自選海鮮丼與睡魔之家，11:20 搭巴士上八甲田山拍巨型雪怪樹冰，傍晚補吃味噌咖哩牛奶拉麵',
+        events: [
+          { time: '08:30', icon: 'seafood', title: '古川市場（青森魚菜中心）「のっけ丼」', note: '飯店步行 5 分鐘，買餐券自由挑選大干貝、海膽、甜蝦與鮪魚中腹鋪成專屬海鮮丼（順手確認八甲田纜車運行狀況）', mapQuery: 'Aomori Gyosai Center Furukawa Market', tag: '必吃早市' },
+          { time: '09:55', icon: 'nebuta', title: '睡魔之家 WARASSE（青森港灣）', note: '09:00 開門，步行 8 分鐘參觀大型祭典睡魔燈籠與花車工藝（11:05 準時離開走回青森站前巴士站）', mapQuery: 'Nebuta Museum WA RASSE', tag: '文化/攝影' },
+          { time: '11:20', icon: 'bus', title: '青森站前 11 號站牌搭 JR 巴士東北「みずうみ號」➔ 八甲田山', note: '車程約 60 分鐘（12:20 抵達山麓站）；若遇強風纜車停駛，無縫改去車程 20 分鐘的「淺蟲溫泉＋鶴龜屋鮪魚丼」', mapQuery: 'Hakkoda Ropeway', tag: '雪山巴士' },
+          { time: '12:30', icon: 'snowcastle', title: '八甲田山樹冰纜車（冬日巨型雪怪）', note: '搭纜車登標高 1,324m 山頂公園站，沿竹竿標記雪道近距離拍攝巨型樹冰雪怪群與陸奧灣全景（14:30 下山）', mapQuery: 'Hakkoda Ropeway Summit Park Station', tag: '自然奇觀' },
+          { time: '14:40', icon: 'bus', title: '搭乘 JR 巴士返回青森站前', note: '車程約 60 分鐘，15:40 返抵青森站前', mapQuery: 'Aomori Station', tag: '巴士' },
+          { time: '16:00', icon: 'ramen', title: '離峰免排隊吃「味の札幌 大西」（味噌咖哩牛奶拉麵）', note: '剛下雪山吃一碗熱騰騰的青森靈魂拉麵＋奶油玉米，趕在 18:30 打烊前輕鬆達陣', mapQuery: 'Aji no Sapporo Onishi Aomori', tag: '靈魂美食' },
+          { time: '17:15', icon: 'apple', title: 'A-FACTORY 採買蘋果酒與伴手禮 ＋ 青森港雪夜散步', note: '營業至 19:00，試喝現釀蘋果氣泡酒 Cidre 與買伴手禮，晚上回飯店整理打包戰利品', mapQuery: 'A-FACTORY Aomori', tag: '伴手禮' }
+        ]
+      },
+      {
+        day: 9,
+        date: '02/14 (日)',
+        region: 'aomori',
+        regionLabel: '青森 ➔ 返台',
+        title: '睡到自然醒・Lovina 最後補貨 ➔ 長榮航空 BR121 返台',
+        summary: '刪掉美術館後最後一天零壓力，享用飯店早餐、站前悠閒採買，中午搭機場巴士返抵桃園',
+        events: [
+          { time: '08:30', icon: 'hotel', title: '睡到自然醒 ＋ 露櫻酒店免費早餐 ＆ 10:00 退房寄行李', note: '從容打包 20kg 託運行李箱與戰利品手提袋，10:00 退房後將行李寄放在飯店櫃檯', mapQuery: 'Hotel Route Inn Aomori Ekimae', tag: '自然醒/退房' },
+          { time: '10:05', icon: 'apple', title: '青森站前商場 Lovina ＆ 新町通最後採買・咖啡時光', note: '在車站共構商場 Lovina 或新町通補買蘋果派、乾貨點心，找間咖啡店喝杯咖啡、吃個輕食午餐', mapQuery: 'Lovina Aomori', tag: '最後採買' },
+          { time: '12:20', icon: 'bus', title: '取行李步行 2 分鐘至青森站前 3 號站牌 ➔ 青森機場（AOJ）', note: '搭乘「青森機場聯絡巴士」（車程約 35–40 分鐘，13:00 抵達機場航廈）', mapQuery: 'Aomori Station Bus Stop 3', tag: '機場巴士' },
+          { time: '13:05', icon: 'plane', title: '辦理長榮航空登機報到、託運 ＆ 免稅店採買', note: '掛完行李後於免稅店補齊白色戀人、ROYCE 或青森蘋果點心', mapQuery: 'Aomori Airport International Terminal', tag: '報到' },
+          { time: '15:30', icon: 'plane', title: '搭乘長榮航空 BR121（青森 AOJ ➔ 桃園 T2）', note: '19:00 返抵桃園國際機場第二航廈，圓滿結束 9 天 8 夜關西＋雪國攝影之旅！', mapQuery: 'Taiwan Taoyuan International Airport Terminal 2', tag: '返抵台灣' }
+        ]
+      }
+    ];
+
+    // ==================== 2. BOOKINGS & OFFICIAL LINKS DATA ====================
+    const bookingsData = [
+      // Flights
+      {
+        category: 'flight',
+        status: 'confirmed',
+        statusText: '已確認 • I42WTV',
+        title: '去程：台灣虎航 IT212（桃園 TPE ➔ 關西 KIX）',
+        timing: '2027/02/06 (六) 14:40 – 17:55',
+        detail: '座位 2F｜含 20kg 託運＋優先行李。出發前 24 小時可線上辦理報到。',
+        url: 'https://www.tigerairtw.com/zh-tw/',
+        urlLabel: '台灣虎航官網管理訂位'
+      },
+      {
+        category: 'flight',
+        status: 'confirmed',
+        statusText: '已確認 • 國內線',
+        title: '中段：ANA 全日空 NH1855（大阪伊丹 ITM ➔ 青森 AOJ）',
+        timing: '2027/02/10 (三) 18:35 – 20:15',
+        detail: '當日末班國內線，起飛前 30 分鐘務必完成行李託運（備用鋰電池、行動電源嚴禁託運）。',
+        url: 'https://www.ana.co.jp/zh/tw/',
+        urlLabel: 'ANA 全日空繁中官網'
+      },
+      {
+        category: 'flight',
+        status: 'confirmed',
+        statusText: '已確認 • 國際線',
+        title: '回程：長榮航空 BR121（青森 AOJ ➔ 桃園 TPE）',
+        timing: '2027/02/14 (日) 15:30 – 19:00',
+        detail: '12:20 青森站前 3 號站牌搭聯絡巴士前往機場，起飛前 2.5 小時抵達報到。',
+        url: 'https://www.evaair.com/zh-tw/index.html',
+        urlLabel: '長榮航空官網管理行程'
+      },
+      // Transport
+      {
+        category: 'transport',
+        status: 'onsite',
+        statusText: '現場購票 / 免預約',
+        title: '關西機場 T1 ➔ 神戶三宮 利木津巴士',
+        timing: 'Day 1 (02/06) 19:15 發車（車程約 65 分）',
+        detail: '出關後至 T1 一樓 6 號站牌自動售票機買票即可，班次密集（19:15 / 19:45 / 20:15 / 20:45），免對號。',
+        url: 'https://www.kate.co.jp/tcn/timetable/detail/KB',
+        urlLabel: '關西機場交通時刻表'
+      },
+      {
+        category: 'transport',
+        status: 'digital',
+        statusText: '手機綁定儲值',
+        title: 'Mobile ICOCA（Apple Wallet 直接新增）',
+        timing: '全行程 JR・地鐵・巴士通用',
+        detail: 'iPhone 16 錢包直接新增 ICOCA 並用信用卡儲值，神戶、姬路、大阪、青森 JR 與巴士皆可直接嗶卡（暖爐列車除外）。',
+        url: 'https://www.westjr.co.jp/global/tc/howto/icoca/',
+        urlLabel: 'JR 西日本 ICOCA 說明'
+      },
+      {
+        category: 'transport',
+        status: 'onsite',
+        statusText: '不可預約 • 現場搶位',
+        title: '津輕鐵道「冬季暖爐列車」車票（硬票）',
+        timing: 'Day 7 (02/12) 12:00 津輕五所川原站發車',
+        detail: '不開放網路預約！11:10 抵達隔壁「津輕五所川原站」現場買一般乘車券（¥870）＋暖爐列車券（¥1,000），提早排隊搶窗邊座。',
+        url: 'https://tsutetsu.com/',
+        urlLabel: '津輕鐵道官方網站'
+      },
+      {
+        category: 'transport',
+        status: 'onsite',
+        statusText: '免預約 • 當天查運行',
+        title: 'JR 巴士東北「みずうみ號」＆ 八甲田山纜車',
+        timing: 'Day 8 (02/13) 11:20 青森站前 11 號站牌發車',
+        detail: '巴士下車刷 IC 卡／付現，纜車山麓站現場買往返票（約 ¥2,200）。2/13 早上 09:30 務必上官網確認是否因強風運休！',
+        url: 'http://www.hakkoda-ropeway.jp/',
+        urlLabel: '八甲田纜車官網運行狀態'
+      },
+      {
+        category: 'transport',
+        status: 'onsite',
+        statusText: '免預約 • 配合航班',
+        title: '青森機場 ⇄ JR 青森站前 聯絡巴士',
+        timing: 'Day 5 20:45 機場發 ／ Day 9 12:20 站前 3 號站牌發',
+        detail: 'JR 巴士東北營運，車程約 35–40 分鐘，可使用 IC 卡或站前售票機購票。',
+        url: 'https://www.aomori-airport.co.jp/access/bus',
+        urlLabel: '青森機場巴士時刻表'
+      },
+      // Dining
+      {
+        category: 'dining',
+        status: 'mustbook',
+        statusText: '務必提前 2–4 週預約',
+        title: '青森必吃海鮮居酒屋：「海坊廚（海坊厨）」',
+        timing: 'Day 7 (02/12 週五) 19:30 晚餐',
+        detail: '青森本町超人氣海鮮名店（週日公休），現撈陸奧灣生魚片拼盤極搶手，建議出發前 2–4 週透過 Tabelog 或請飯店協助訂位。',
+        url: 'https://tabelog.com/aomori/A0201/A020101/2000720/',
+        urlLabel: 'Tabelog 海坊廚頁面'
+      },
+      {
+        category: 'dining',
+        status: 'mustbook',
+        statusText: '建議提前線上訂位',
+        title: '神戶牛燒肉：「Okatora（岡虎）」或「石田屋」',
+        timing: 'Day 2 (02/07 週日) 20:00 晚餐',
+        detail: '三宮站北側神戶牛燒肉名店，週日晚餐時段建議提前線上預訂席次。',
+        url: 'https://tabelog.com/hyogo/C28110/rstLst/yakiniku/',
+        urlLabel: 'Tabelog 三宮神戶牛燒肉'
+      },
+      {
+        category: 'dining',
+        status: 'onsite',
+        statusText: '現場抽號碼牌候位',
+        title: '弘前藤田紀念庭園「大正浪漫喫茶室」蘋果派',
+        timing: 'Day 6 (02/11 週四) 午後甜點',
+        detail: '適逢日本建國紀念日假日，抵達後建議先去門口登記候位號碼牌，再逛庭園或洋館。',
+        url: 'https://www.hirosaki-kanko.or.jp/',
+        urlLabel: '弘前觀光協會官網'
+      },
+      // Tickets
+      {
+        category: 'ticket',
+        status: 'mustbook',
+        statusText: '建議提前線上購票',
+        title: '大阪海遊館（指定入場時段電子票）',
+        timing: 'Day 5 (02/10 週三) 10:00 開館第一批進場',
+        detail: '海遊館採時段制入場，強烈建議出發前 1 個月於官網線上購買 10:00 電子票，掃 QR Code 直接進場免排隊。',
+        url: 'https://www.kaiyukan.com/language/chinese_traditional/',
+        urlLabel: '大阪海遊館繁中官網購票'
+      },
+      {
+        category: 'ticket',
+        status: 'onsite',
+        statusText: '現場購票（¥1,050）',
+        title: '姬路城 ＋ 好古園 共通券',
+        timing: 'Day 3 (02/08 週一) 09:45 入城',
+        detail: '平日週一早上人潮適中，現場售票處購買「姬路城・好古園共通券」最划算（單買姬路城 ¥1,000，加好古園只要多 ¥50）。',
+        url: 'https://www.city.himeji.lg.jp/castle/',
+        urlLabel: '姬路城官方網站'
+      },
+      {
+        category: 'ticket',
+        status: 'onsite',
+        statusText: '現場購票（¥650）',
+        title: '五所川原「立佞武多之館」展示室門票',
+        timing: 'Day 7 (02/12 週五) 14:25 參觀',
+        detail: '五所川原站步行 5 分鐘，現場購票即可，搭電梯上 4 樓沿螺旋坡道俯瞰 23 公尺巨型睡魔。',
+        url: 'https://tachineputa-kan.jp/',
+        urlLabel: '立佞武多之館官網'
+      },
+      // Digital / Insurance
+      {
+        category: 'digital',
+        status: 'digital',
+        statusText: '出發前 6 小時完成',
+        title: 'Visit Japan Web（入境審查 ＋ 海關申報）',
+        timing: '2027/02/06 入境關西機場 T1 必備',
+        detail: '線上填寫航班（IT212）與第一晚住宿（BRENZA HOTEL），生成 QR Code 後截圖存進 iPhone 相簿。',
+        url: 'https://services.digital.go.jp/zh-cmn-hant/visit-japan-web/',
+        urlLabel: 'Visit Japan Web 官方入口'
+      },
+      {
+        category: 'digital',
+        status: 'digital',
+        statusText: '出發前開通設定',
+        title: '日本漫遊 eSIM（Docomo / KDDI 雙網原生線路）',
+        timing: '2027/02/06 – 02/14 全程 9 日',
+        detail: 'iPhone 16 支援雙 eSIM，青森雪區與八甲田山區建議選用 Docomo 或 KDDI 原生漫遊線路訊號最穩。',
+        url: 'https://www.klook.com/zh-TW/search/result/?query=%E6%97%A5%E6%9C%AC%20eSIM',
+        urlLabel: 'Klook 日本原生 eSIM 方案'
+      },
+      {
+        category: 'digital',
+        status: 'mustbook',
+        statusText: '出發前完成投保',
+        title: '海外旅平險 ＋ 旅遊不便險（含冬季班機延誤）',
+        timing: '涵蓋 2027/02/06 – 02/14 全程',
+        detail: '2 月東北雪季偶有暴風雪影響航班，建議加保含「班機延誤、旅程更改、行李延誤」之旅遊不便險。',
+        url: 'https://www.cathay-ins.com.tw/cathayins/personal/travel/',
+        urlLabel: '國泰產險海外旅平險參考'
+      }
+    ];
+
+    // ==================== 3. ULTRA-DETAILED PACKING CHECKLIST DATA ====================
+    const packingCategories = [
+      {
+        id: 'cat-docs',
+        title: '1. 證件、金融與重要確認單',
+        badge: '8 ITEMS',
+        icon: 'fa-passport',
+        items: [
+          { id: 'pk-doc-1', text: '中華民國護照正本（確認效期至 2027/08/15 以上，建議拍一頁資料頁存手機備份）' },
+          { id: 'pk-doc-2', text: 'Visit Japan Web 入境審查 ＋ 海關申報 QR Code 離線截圖（存進 iPhone 收藏相簿）' },
+          { id: 'pk-doc-3', text: '三段電子機票憑證 PDF（虎航 IT212 代號 I42WTV、ANA NH1855、長榮 BR121）' },
+          { id: 'pk-doc-4', text: 'Agoda 三間飯店確認單 PDF（BRENZA #1806885510、KKR Osaka #1783283906、露櫻 #1781644448）' },
+          { id: 'pk-doc-5', text: '日幣現鈔（建議備妥 ¥60,000 – ¥80,000，津輕暖爐列車、古川市場與部分居酒屋僅收現金）' },
+          { id: 'pk-doc-6', text: '海外高回饋實體信用卡 ×2 張（開啟海外交易與預借現金密碼，並綁定 iPhone Apple Pay）' },
+          { id: 'pk-doc-7', text: '日幣零錢收納包（日本 100 円、500 円硬幣極多，投幣機與循環巴士超常用）' },
+          { id: 'pk-doc-8', text: '海外旅平險＋不便險電子保單（存離線檔案，方便雪季班機延誤理賠申請）' }
+        ]
+      },
+      {
+        id: 'cat-gear',
+        title: '2. 攝影與電子裝備（Fuji X-E5 ＆ Apple 生態系）',
+        badge: '13 ITEMS',
+        icon: 'fa-camera-retro',
+        items: [
+          { id: 'pk-gear-1', text: 'Fujifilm X-E5 相機機身（出發前更新韌體、格式化記憶卡、設定日本時區）' },
+          { id: 'pk-gear-2', text: 'Tamron 18-300mm F/3.5-6.3 旅遊變焦鏡（一鏡走天涯拍建築與雪景）' },
+          { id: 'pk-gear-3', text: '大光圈定焦鏡頭（如 23mm 或 35mm，拍弘前夜祭雪燈籠、海坊廚居酒屋低光源）' },
+          { id: 'pk-gear-4', text: '相機電池 ×3 顆（八甲田山頂 -15°C 掉電極快，備用電池務必放貼身外套內袋保溫）' },
+          { id: 'pk-gear-5', text: '雙槽電池充電器 ＋ USB-C 充電線（晚上回飯店一次充飽全部電池）' },
+          { id: 'pk-gear-6', text: '高速 SD 記憶卡 ×2 張（主卡＋備用卡，建議 128GB 以上）' },
+          { id: 'pk-gear-7', text: '鏡頭拭鏡布、氣吹球、一次性酒精拭鏡紙（擦拭融雪水滴）' },
+          { id: 'pk-gear-8', text: '鏡頭遮光罩 ＋ 大型加厚拉鍊密封袋（從雪地進暖氣房前先裝袋密封，防止鏡片起霧結露）' },
+          { id: 'pk-gear-9', text: '輕便小型腳架 / 桌上型小腳架（拍神戶港夜景、弘前城雪燈籠夜間點燈）' },
+          { id: 'pk-gear-10', text: 'MacBook Air M4 ＋ 外接 NVMe SSD ＋ USB-C 讀卡機（每晚備份照片與 Photomator 修 RAW 檔）' },
+          { id: 'pk-gear-11', text: 'iPhone 16（已設定 Apple Wallet ICOCA）＋ Apple Watch Series 7 ＆ 磁吸充電線' },
+          { id: 'pk-gear-12', text: '65W 多孔 GaN 氮化鎵快充頭（日本雙孔扁插通用，免轉接頭）' },
+          { id: 'pk-gear-13', text: '10,000mAh 行動電源（嚴禁託運！搭虎航、ANA、長榮皆須放隨身登機包）＋ AirTag（放 28 吋行李箱）' }
+        ]
+      },
+      {
+        id: 'cat-clothes',
+        title: '3. 雪國洋蔥式穿搭（關西 5°C vs 青森 -5°C 溫差）',
+        badge: '9 ITEMS',
+        icon: 'fa-shirt',
+        items: [
+          { id: 'pk-clo-1', text: '防風防水羽絨大衣 或 GORE-TEX 兩件式雪衣（青森下濕雪時普通呢大衣會吸濕結冰）' },
+          { id: 'pk-clo-2', text: '發熱衣 ×4 件（建議 2 件一般發熱衣給關西，2 件 Uniqlo 極暖／超極暖給青森雪國）' },
+          { id: 'pk-clo-3', text: '中層保暖衣物 ×3 件（刷毛衛衣、針織毛衣或輕羽絨背心，日本室內暖氣極強方便穿脫）' },
+          { id: 'pk-clo-4', text: '防風內刷毛長褲 ×2 件 ＋ 牛仔褲／休閒長褲 ×2 件（可內搭發熱緊身褲）' },
+          { id: 'pk-clo-5', text: '厚羊毛襪 ×5 雙（Smartwool 等級，Day 3 登姬路城天守閣脫鞋踩木地板與雪地必備）' },
+          { id: 'pk-clo-6', text: '防風遮耳毛帽（八甲田山頂與弘前夜祭風極大，必須能蓋住耳朵且不易被風吹飛）' },
+          { id: 'pk-clo-7', text: '保暖頸圍 / 圍巾（頸圍比長圍巾更防風、搭暖爐列車與纜車也不易勾到）' },
+          { id: 'pk-clo-8', text: '防水防風觸控手套（或攝影露指翻蓋手套，零下按 Fuji X-E5 快門才不會凍傷手指）' },
+          { id: 'pk-clo-9', text: '貼身內衣褲 ×5 套 ＋ 輕便睡衣（露櫻酒店有投幣式洗衣機與大浴場，4 晚中間可洗烘一次）' }
+        ]
+      },
+      {
+        id: 'cat-snow',
+        title: '4. 雪地防滑與禦寒消耗品',
+        badge: '5 ITEMS',
+        icon: 'fa-snowflake',
+        items: [
+          { id: 'pk-snow-1', text: '防滑防水中筒雪靴（鞋底需有深齒紋，建議出發前先噴一層防水防污噴霧）' },
+          { id: 'pk-snow-2', text: '可拆式簡易冰爪（橡膠套式，青森市區人行道夜間結黑冰時套上超防摔）' },
+          { id: 'pk-snow-3', text: '手握式暖暖包 ×10 片（放口袋暖手與暖相機備用電池）' },
+          { id: 'pk-snow-4', text: '黏貼式暖暖包 ×10 片（貼後腰與肩胛骨，弘前雪燈籠祭夜間站立賞燈超保暖）' },
+          { id: 'pk-snow-5', text: '鞋墊式暖暖包 ×4 雙（八甲田山樹冰纜車與雪地步行防止腳底凍麻）' }
+        ]
+      },
+      {
+        id: 'cat-care',
+        title: '5. 個人護理、極乾保濕與常備藥品',
+        badge: '8 ITEMS',
+        icon: 'fa-kit-medical',
+        items: [
+          { id: 'pk-care-1', text: '高保濕護唇膏（日本冬季乾燥＋暖氣房，嘴唇極易乾裂）' },
+          { id: 'pk-care-2', text: '高滋潤護手霜 ＋ 臉部保濕乳液／凡士林（洗完大浴場後務必擦拭）' },
+          { id: 'pk-care-3', text: '防曬乳（雪地對紫外線反射率高達 80%，晴天拍八甲田樹冰容易曬傷）' },
+          { id: 'pk-care-4', text: '折疊牙刷牙膏組（響應環保部分日本商旅不主動提供，隨身攜帶最安心）' },
+          { id: 'pk-care-5', text: '常備藥品包：綜合感冒藥、止痛退燒藥（普拿疼/EVE）、腸胃藥、暈車藥' },
+          { id: 'pk-care-6', text: '休足時間 / 酸痛貼布 ＋ OK 繃（每天步行 1.5 萬步，睡前貼小腿隔天繼續戰）' },
+          { id: 'pk-care-7', text: '口罩 ×10 個（搭飛機、新幹線與阻隔零下冷空氣直接刺激喉嚨）' },
+          { id: 'pk-care-8', text: '隨身面紙 ×4 包 ＋ 濕紙巾（吃烤魷魚、路邊小吃擦手用）' }
+        ]
+      },
+      {
+        id: 'cat-luggage',
+        title: '6. 行李收納與戰利品擴充配件',
+        badge: '6 ITEMS',
+        icon: 'fa-bag-shopping',
+        items: [
+          { id: 'pk-lug-1', text: '28 吋耐用硬殼行李箱（大輪徑雙輪款推雪地較穩，出發前檢查 TSA 海關鎖正常）' },
+          { id: 'pk-lug-2', text: '防水行李箱保護套 ＋ 行李箱束帶 ＋ 行李吊牌（防止青森融雪泥水弄髒箱體）' },
+          { id: 'pk-lug-3', text: '可折疊大型旅行袋 / 購物袋（回程長榮航空可多掛一件或放 A-FACTORY 蘋果酒、BOOKOFF 攝影集）' },
+          { id: 'pk-lug-4', text: '衣物壓縮袋 ×3 個（把蓬鬆羽絨與毛衣壓扁，騰出一半行李箱空間裝戰利品）' },
+          { id: 'pk-lug-5', text: '透明夾鏈袋 ×5 個（集中收納日本免稅購物收據、津輕暖爐列車硬票紀念與名片）' },
+          { id: 'pk-lug-6', text: '隨身斜背相機包 / 防潑水後背包（白天跑行程放 X-E5、水瓶、暖暖包與行動電源）' }
+        ]
+      },
+      {
+        id: 'cat-final48',
+        title: '7. 出發前 48 小時最終確認任務',
+        badge: '7 ITEMS',
+        icon: 'fa-clipboard-check',
+        items: [
+          { id: 'pk-48-1', text: '【已完成】取消重疊的青森備案 Hotel Aomori（保留神戶 BRENZA、大阪 KKR、青森露櫻）' },
+          { id: 'pk-48-2', text: '確認 Day 7 (2/12 19:30) 青森「海坊廚」與 Day 2 (2/7 20:00) 神戶牛晚餐訂位' },
+          { id: 'pk-48-3', text: '確認已購買 Day 5 (2/10 10:00) 大阪海遊館指定時段電子門票' },
+          { id: 'pk-48-4', text: '完成 Visit Japan Web 填寫並將兩個 QR Code 截圖存進手機' },
+          { id: 'pk-48-5', text: '安裝日本漫遊 eSIM（抵達關西機場降落後再切換開啟數據漫遊）' },
+          { id: 'pk-48-6', text: '確認 iPhone Wallet ICOCA 餘額充足（建議先儲值 ¥5,000）' },
+          { id: 'pk-48-7', text: '檢查行動電源、相機電池、MacBook 與 Apple Watch 全數充飽電' }
+        ]
+      }
+    ];
+
+    // ==================== 4. CURATED SPOTS DATA ====================
+    const curatedSpots = [
+      { name: '海坊廚（海坊厨）', city: 'aomori', cityLabel: '青森本町', category: 'dining', badge: 'Day 7 必訂晚餐', desc: '青森超人氣深夜海鮮居酒屋，主打現撈陸奧灣刺身拼盤與津輕地酒，務必提前預約 2/12 19:30。', query: 'Umibouzu Aomori Honcho' },
+      { name: 'Kobe Beef Yakiniku Okatora', city: 'kobe', cityLabel: '神戶三宮', category: 'dining', badge: 'Day 2 必訂晚餐', desc: '三宮站北側神戶牛燒肉名店，建議訂位 2/7 20:00，逛完港灣後大口吃和牛。', query: 'Kobe Beef Yakiniku Okatora Sannomiya' },
+      { name: 'THE BOOK END', city: 'kobe', cityLabel: '神戶海岸通', category: 'photo-book', badge: '攝影集專門店', desc: '隱身於海岸ビルヂング 302 室的攝影集書店與藝廊（11:00–18:00），選書極具品味。', query: 'THE BOOK END Kobe' },
+      { name: 'HUMAN MADE KOBE ＆ BEAMS', city: 'kobe', cityLabel: '神戶舊居留地', category: 'photo-book', badge: 'Day 3 選物巡禮', desc: '舊居留地與三宮町一帶必逛選物店（HUMAN MADE 開至 19:00、BEAMS KOBE 開至 20:00）。', query: 'HUMAN MADE KOBE' },
+      { name: '兵庫縣立美術館', city: 'kobe', cityLabel: '神戶灘區', category: 'photo-book', badge: '安藤忠雄建築', desc: '清水模幾何光影、迴旋樓梯與屋頂海邊大青蛙雕塑，Fujifilm X-E5 建築攝影聖地。', query: 'Hyogo Prefectural Museum of Art' },
+      { name: '中崎町復古街區 ＆ 梅田書店', city: 'osaka', cityLabel: '大阪梅田', category: 'photo-book', badge: 'Day 4 街拍書店', desc: '保留戰前木造長屋與個性咖啡廳的街拍勝地，順逛丸善＆淳久堂書店梅田店。', query: 'Nakazakicho Osaka' },
+      { name: '大阪海遊館', city: 'osaka', cityLabel: '大阪天保山', category: 'photo-book', badge: 'Day 5 必去', desc: '10:00 開館第一批進場人最少，近距離拍攝巨型鯨鯊與環太平洋深海藍光。', query: 'Osaka Aquarium Kaiyukan' },
+      { name: '古川市場（青森魚菜中心）', city: 'aomori', cityLabel: '青森站前', category: 'dining', badge: 'Day 8 自組海鮮丼', desc: '買餐券（約 ¥2,000）自由挑選大干貝、海膽、甜蝦與鮪魚中腹鋪成豪華蓋飯。', query: 'Aomori Gyosai Center Furukawa Market' },
+      { name: '味の札幌 大西', city: 'aomori', cityLabel: '青森古川', category: 'dining', badge: 'Day 8 靈魂拉麵', desc: '元祖「味噌咖哩牛奶拉麵」名店，營業至 18:30，Day 8 下午 16:00 從八甲田山下來免排隊直接吃。', query: 'Aji no Sapporo Onishi Aomori' },
+      { name: '大正浪漫喫茶室（藤田紀念庭園）', city: 'aomori', cityLabel: '弘前公園旁', category: 'dining', badge: 'Day 6 蘋果派', desc: '在洋風玻璃屋內品嚐弘前多家名店現烤蘋果派與手沖咖啡，窗外即是雪景庭園。', query: 'Taisho Roman Tea Room Hirosaki' },
+      { name: 'BOOKOFF 青森店', city: 'aomori', cityLabel: '青森市區', category: 'photo-book', badge: 'Day 7 二手尋寶', desc: '營業至 22:00，適合晚上慢慢翻找絕版日本攝影集、寫真集與二手漫畫模型。', query: 'BOOKOFF Aomori' },
+      { name: 'A-FACTORY', city: 'aomori', cityLabel: '青森港灣', category: 'dining', badge: '蘋果氣泡酒', desc: '青森站前港邊玻璃倉庫（營業至 19:00），可儲值試飲多款現釀青森蘋果酒 Cidre。', query: 'A-FACTORY Aomori' }
+    ];
+
+    // ==================== 5. MINIMALIST JAPANESE ICON SYSTEM ====================
+    const iconThemes = {
+      plane: {
+        bg: 'from-sky-50 to-blue-100/80 border-sky-200/80 text-sky-700',
+        watermark: 'text-sky-900',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`
+      },
+      bus: {
+        bg: 'from-slate-100 to-zinc-200/70 border-slate-200 text-slate-700',
+        watermark: 'text-slate-900',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16"/><path d="M8 15h.01"/><path d="M16 15h.01"/><path d="M6 18v2"/><path d="M18 18v2"/></svg>`
+      },
+      train: {
+        bg: 'from-indigo-50 to-slate-100 border-indigo-200/70 text-indigo-800',
+        watermark: 'text-indigo-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14"/><path d="M12 3v7"/><circle cx="8.5" cy="13.5" r="1"/><circle cx="15.5" cy="13.5" r="1"/><path d="M7 20l2-3"/><path d="M17 20l-2-3"/></svg>`
+      },
+      stove: {
+        bg: 'from-amber-50 to-orange-100/80 border-amber-200 text-amber-800',
+        watermark: 'text-amber-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h15l2-4H6l-3 4z"/><path d="M6 12V7h7v5"/><path d="M16 12V9"/><path d="M16 6c0-1.5 1.5-2 1.5-3.5"/><circle cx="7" cy="18" r="2"/><circle cx="15" cy="18" r="2"/></svg>`
+      },
+      hotel: {
+        bg: 'from-stone-100 to-neutral-200/70 border-stone-300/70 text-stone-700',
+        watermark: 'text-stone-900',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/><path d="M9 10h.01"/><path d="M15 10h.01"/><path d="M9 14h.01"/><path d="M15 14h.01"/></svg>`
+      },
+      torii: {
+        bg: 'from-rose-50 to-red-100/70 border-rose-200/80 text-rose-800',
+        watermark: 'text-rose-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6c5 1.5 13 1.5 18 0"/><path d="M5 10h14"/><path d="M7 6.5V21"/><path d="M17 6.5V21"/><path d="M12 6.8V10"/></svg>`
+      },
+      buddha: {
+        bg: 'from-amber-50 to-yellow-100/70 border-amber-200/80 text-amber-800',
+        watermark: 'text-amber-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="3"/><path d="M12 3.5a1 1 0 0 1 0 1"/><path d="M6.5 18.5c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6"/><path d="M4 19.5h16"/><path d="M7 21.5h10"/></svg>`
+      },
+      museum: {
+        bg: 'from-emerald-50 to-teal-100/70 border-emerald-200/80 text-teal-800',
+        watermark: 'text-teal-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M9 4v16"/><path d="M3 12h18"/><circle cx="15" cy="8" r="1.5"/></svg>`
+      },
+      book: {
+        bg: 'from-stone-100 to-amber-50 border-stone-300/70 text-stone-800',
+        watermark: 'text-stone-900',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2V5z"/><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8V5z"/></svg>`
+      },
+      bag: {
+        bg: 'from-orange-50 to-amber-100/60 border-orange-200/80 text-orange-800',
+        watermark: 'text-orange-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>`
+      },
+      camera: {
+        bg: 'from-zinc-100 to-stone-200/70 border-zinc-300 text-zinc-800',
+        watermark: 'text-zinc-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.2"/><path d="M7 6l1.5-2h7L17 6"/><circle cx="17.5" cy="9" r="0.6"/></svg>`
+      },
+      porttower: {
+        bg: 'from-cyan-50 to-sky-100/80 border-cyan-200 text-cyan-800',
+        watermark: 'text-cyan-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3c1.5 5 1.5 11 0 16"/><path d="M14 3c-1.5 5-1.5 11 0 16"/><path d="M8 19h8"/><path d="M4 21c4-1 12-1 16 0"/></svg>`
+      },
+      bridge: {
+        bg: 'from-blue-50 to-indigo-100/70 border-blue-200 text-blue-800',
+        watermark: 'text-blue-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16"/><path d="M17 4v16"/><path d="M2 15h20"/><path d="M2 13c2.5 0 4-3 5-7 2 5 8 5 10 0 1 4 2.5 7 5 7"/><path d="M3 19c4-1 14-1 18 0"/></svg>`
+      },
+      castle: {
+        bg: 'from-amber-50 to-stone-200/70 border-amber-200/80 text-stone-800',
+        watermark: 'text-stone-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20h14l-1.5-5h-11L5 20z"/><path d="M7 15l-1-3h12l-1 3"/><path d="M8.5 12L7.5 9h9l-1 3"/><path d="M10 9l2-3 2 3"/></svg>`
+      },
+      snowcastle: {
+        bg: 'from-sky-50 to-indigo-100/70 border-sky-200 text-sky-800',
+        watermark: 'text-sky-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20h14l-1.5-5h-11L5 20z"/><path d="M7 15l-1-3h12l-1 3"/><path d="M9 12l3-4 3 4"/><path d="M18 4v4"/><path d="M16 6h4"/></svg>`
+      },
+      lantern: {
+        bg: 'from-amber-100/80 to-orange-100 border-amber-300/80 text-amber-800',
+        watermark: 'text-amber-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19c0-5 2-11 5-11s5 6 5 11H7z"/><path d="M10.5 19v-4a1.5 1.5 0 0 1 3 0v4"/><path d="M5 5l1.5 1.5"/><path d="M19 5l-1.5 1.5"/><path d="M12 3v2"/></svg>`
+      },
+      nebuta: {
+        bg: 'from-red-50 to-rose-100/80 border-rose-200 text-rose-800',
+        watermark: 'text-rose-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7l3-3 3 2 3-2 3 3-1 9-5 4-5-4-1-9z"/><path d="M9 10l2 1"/><path d="M15 10l-2 1"/><path d="M9.5 15c1.5-1 3.5-1 5 0"/></svg>`
+      },
+      whale: {
+        bg: 'from-blue-50 to-cyan-100/80 border-blue-200 text-blue-800',
+        watermark: 'text-blue-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13c3-4 9-5 14-2l4-3-1 5 1 4-4-2c-4 2-10 2-14-2z"/><circle cx="7.5" cy="12" r="0.8"/><path d="M4 19c3-1 6 1 9 0s5-1 7 0"/></svg>`
+      },
+      ramen: {
+        bg: 'from-orange-50 to-amber-100/80 border-orange-200 text-orange-800',
+        watermark: 'text-orange-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16a8 8 0 0 1-16 0z"/><path d="M8 20h8"/><path d="M5 7l14-2"/><path d="M5 9.5h14"/></svg>`
+      },
+      seafood: {
+        bg: 'from-rose-50 to-orange-100/70 border-rose-200 text-rose-800',
+        watermark: 'text-rose-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h16a8 8 0 0 1-16 0z"/><path d="M7 13c1-3 4-4 7-2l3-2v4"/><path d="M8 20h8"/></svg>`
+      },
+      sake: {
+        bg: 'from-amber-50 to-rose-100/60 border-amber-200 text-stone-800',
+        watermark: 'text-stone-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h4l-.5 3c2 1.5 3 4 2.5 8-.3 2.5-1.5 4-4 4s-3.7-1.5-4-4c-.5-4 .5-6.5 2.5-8L9 4z"/><path d="M16 14h4l-.5 5h-3l-.5-5z"/></svg>`
+      },
+      apple: {
+        bg: 'from-red-50 to-rose-100/80 border-red-200 text-red-700',
+        watermark: 'text-red-950',
+        svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7c-3.5-1.5-7 1-7 5.5 0 4.5 3 7.5 5.5 7.5 1 0 1.5-.5 1.5-.5s.5.5 1.5.5c2.5 0 5.5-3 5.5-7.5C19 8 15.5 5.5 12 7z"/><path d="M12 7c0-2 1.5-3.5 3-4"/></svg>`
+      }
+    };
+
+    // ==================== STATE & HELPERS ====================
+    let activeDayFilter = 'all';
+    let expandedDays = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    let packingFilter = 'all';
+    let collapsedPackingCats = new Set();
+
+    function getRegionColors(region) {
+      if (region === 'kobe') return { bg: 'bg-kobe', text: 'text-kobe', soft: 'bg-kobe/10', border: 'border-kobe' };
+      if (region === 'osaka') return { bg: 'bg-osaka', text: 'text-osaka', soft: 'bg-osaka/10', border: 'border-osaka' };
+      return { bg: 'bg-aomori', text: 'text-aomori', soft: 'bg-aomori/10', border: 'border-aomori' };
+    }
+
+    function getMapsUrl(query) {
+      return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+    }
+
+    // ==================== TAB NAVIGATION ====================
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.add('hidden'));
+      document.getElementById(`panel-${tabName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('bg-ink', 'text-white', 'shadow-sm');
+        btn.classList.add('text-muted', 'hover:text-ink');
+      });
+      const activeBtn = document.getElementById(`tab-${tabName}`);
+      activeBtn.classList.remove('text-muted', 'hover:text-ink');
+      activeBtn.classList.add('bg-ink', 'text-white', 'shadow-sm');
+    }
+
+    function jumpToDay(dayNum) {
+      switchTab('itinerary');
+      filterByDay('all');
+      expandedDays.add(dayNum);
+      renderItinerary();
+      setTimeout(() => {
+        const el = document.getElementById(`day-card-${dayNum}`);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    }
+
+    // ==================== RENDER OVERVIEW MATRIX ====================
+    function renderOverviewMatrix() {
+      const container = document.getElementById('overview-matrix');
+      const dayIconMap = {
+        1: 'plane',
+        2: 'museum',
+        3: 'castle',
+        4: 'camera',
+        5: 'whale',
+        6: 'lantern',
+        7: 'stove',
+        8: 'snowcastle',
+        9: 'apple'
+      };
+      container.innerHTML = itineraryData.map(d => {
+        const colors = getRegionColors(d.region);
+        const theme = iconThemes[dayIconMap[d.day]] || iconThemes.camera;
+        return `
+          <button onclick="jumpToDay(${d.day})" class="w-full text-left px-4 py-3 hover:bg-stone-50 transition flex items-center justify-between gap-3 group">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-xl bg-gradient-to-br ${theme.bg} border flex items-center justify-center shrink-0">
+                <div class="w-4 h-4">${theme.svg}</div>
+              </div>
+              <span class="font-mono text-xs font-bold px-2 py-1 rounded-md ${colors.soft} ${colors.text} shrink-0">
+                D${d.day} • ${d.date.split(' ')[0]}
+              </span>
+              <div class="truncate">
+                <div class="font-medium text-sm text-ink group-hover:underline truncate">${d.title}</div>
+                <div class="text-xs text-muted truncate">${d.summary}</div>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-right text-xs text-stone-300 group-hover:text-ink transition shrink-0"></i>
+          </button>
+        `;
+      }).join('');
+    }
+
+    // ==================== RENDER ITINERARY ====================
+    function renderDayPills() {
+      const container = document.getElementById('day-pills');
+      const allBtn = `
+        <button onclick="filterByDay('all')" class="px-3 py-1.5 rounded-full text-xs font-mono font-medium transition shrink-0 ${activeDayFilter === 'all' ? 'bg-ink text-white' : 'bg-white border border-hairline text-muted hover:text-ink'}">
+          ALL 9 DAYS
+        </button>
+      `;
+      const dayBtns = itineraryData.map(d => {
+        const isActive = activeDayFilter === d.day;
+        return `
+          <button onclick="filterByDay(${d.day})" class="px-3 py-1.5 rounded-full text-xs font-mono font-medium transition shrink-0 ${isActive ? 'bg-ink text-white' : 'bg-white border border-hairline text-muted hover:text-ink'}">
+            D${d.day} (${d.date.split(' ')[0]})
+          </button>
+        `;
+      }).join('');
+      container.innerHTML = allBtn + dayBtns;
+    }
+
+    function filterByDay(day) {
+      activeDayFilter = day;
+      if (day !== 'all') {
+        expandedDays.add(day);
+      }
+      renderDayPills();
+      renderItinerary();
+    }
+
+    function toggleDayExpand(day) {
+      if (expandedDays.has(day)) {
+        expandedDays.delete(day);
+      } else {
+        expandedDays.add(day);
+      }
+      renderItinerary();
+    }
+
+    function toggleAllDays(expand) {
+      if (expand) {
+        itineraryData.forEach(d => expandedDays.add(d.day));
+      } else {
+        expandedDays.clear();
+      }
+      renderItinerary();
+    }
+
+    function renderItinerary() {
+      const container = document.getElementById('itinerary-container');
+      const filtered = activeDayFilter === 'all'
+        ? itineraryData
+        : itineraryData.filter(d => d.day === activeDayFilter);
+
+      container.innerHTML = filtered.map(d => {
+        const colors = getRegionColors(d.region);
+        const isOpen = expandedDays.has(d.day);
+
+        const eventsHtml = d.events.map((ev, idx) => {
+          const isLast = idx === d.events.length - 1;
+          const theme = iconThemes[ev.icon] || iconThemes.camera;
+          return `
+            <div class="relative pl-6 sm:pl-8 ${isLast ? '' : 'pb-4'}">
+              ${isLast ? '' : '<div class="absolute left-[7px] top-4 bottom-0 w-[1.5px] bg-stone-200"></div>'}
+              <div class="absolute left-0 top-3.5 w-4 h-4 rounded-full bg-white border-2 ${colors.border} flex items-center justify-center z-10">
+                <div class="w-1.5 h-1.5 rounded-full ${colors.bg}"></div>
+              </div>
+
+              <div class="event-item-card p-3.5 sm:p-4">
+                <div class="pointer-events-none select-none absolute -right-3 -bottom-3 w-24 h-24 sm:w-28 sm:h-28 opacity-[0.045] ${theme.watermark}" aria-hidden="true">
+                  ${theme.svg}
+                </div>
+
+                <div class="relative z-10 flex items-start gap-3 sm:gap-3.5">
+                  <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br ${theme.bg} border flex items-center justify-center shrink-0 mt-0.5 shadow-[0_1px_2px_rgba(0,0,0,0.03)]">
+                    <div class="w-5 h-5">
+                      ${theme.svg}
+                    </div>
+                  </div>
+
+                  <div class="flex-1 min-w-0 flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-4">
+                    <div class="space-y-1 min-w-0">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="font-mono text-xs sm:text-sm font-semibold ${colors.text}">${ev.time}</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded-md bg-stone-100/90 text-stone-600 font-medium">${ev.tag}</span>
+                      </div>
+                      <h4 class="font-semibold text-sm sm:text-base text-ink leading-snug">${ev.title}</h4>
+                      <p class="text-xs sm:text-sm text-muted leading-relaxed">${ev.note}</p>
+                    </div>
+
+                    <a href="${getMapsUrl(ev.mapQuery)}" target="_blank" rel="noopener noreferrer"
+                       class="self-start sm:self-center shrink-0 inline-flex items-center gap-1.5 text-xs font-mono px-2.5 py-1.5 rounded-lg border border-hairline bg-white/90 hover:bg-stone-100 text-ink transition mt-0.5 sm:mt-0">
+                      <i class="fa-solid fa-location-dot ${colors.text}"></i>
+                      <span>Maps</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <article id="day-card-${d.day}" class="editorial-card overflow-hidden">
+            <button onclick="toggleDayExpand(${d.day})" class="w-full text-left p-4 sm:p-5 flex items-center justify-between gap-3 hover:bg-stone-50/70 transition">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs font-bold uppercase px-2.5 py-0.5 rounded-full ${colors.bg} text-white">
+                    DAY ${d.day} • ${d.date}
+                  </span>
+                  <span class="text-xs font-medium ${colors.text}">${d.regionLabel}</span>
+                </div>
+                <h3 class="font-serif text-base sm:text-xl font-bold text-ink">${d.title}</h3>
+                <p class="text-xs text-muted">${d.summary}</p>
+              </div>
+              <div class="w-8 h-8 rounded-full border border-hairline flex items-center justify-center text-muted shrink-0">
+                <i class="fa-solid fa-chevron-${isOpen ? 'up' : 'down'} text-xs"></i>
+              </div>
+            </button>
+
+            <div class="${isOpen ? 'block' : 'hidden'} px-4 sm:px-6 pb-5 pt-2 border-t border-hairline bg-white">
+              ${eventsHtml}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ==================== RENDER BOOKINGS & OFFICIAL LINKS ====================
+    function getBookingStatusBadge(status) {
+      switch (status) {
+        case 'confirmed':
+          return 'bg-emerald-50 text-emerald-800 border-emerald-200';
+        case 'mustbook':
+          return 'bg-rose-50 text-rose-800 border-rose-200';
+        case 'digital':
+          return 'bg-sky-50 text-sky-800 border-sky-200';
+        default:
+          return 'bg-amber-50 text-amber-800 border-amber-200';
+      }
+    }
+
+    function filterBookings(category) {
+      document.querySelectorAll('.booking-pill').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.remove('bg-stone-100', 'text-muted');
+          btn.classList.add('bg-ink', 'text-white');
+        } else {
+          btn.classList.remove('bg-ink', 'text-white');
+          btn.classList.add('bg-stone-100', 'text-muted');
+        }
+      });
+
+      const filtered = category === 'all'
+        ? bookingsData
+        : bookingsData.filter(b => b.category === category);
+
+      const grid = document.getElementById('bookings-grid');
+      grid.innerHTML = filtered.map(b => {
+        const badgeClass = getBookingStatusBadge(b.status);
+        return `
+          <div class="editorial-card p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-mono font-semibold px-2.5 py-0.5 rounded-full border ${badgeClass}">
+                  ${b.statusText}
+                </span>
+                <span class="text-[11px] font-mono text-muted">${b.timing}</span>
+              </div>
+              <h3 class="font-serif font-bold text-base text-ink leading-snug">${b.title}</h3>
+              <p class="text-xs text-muted mt-1.5 leading-relaxed">${b.detail}</p>
+            </div>
+            <div class="mt-3.5 pt-2.5 border-t border-hairline flex items-center justify-between gap-2">
+              <span class="text-[11px] font-mono text-stone-400 truncate">${b.url.replace(/^https?:\/\//, '')}</span>
+              <a href="${b.url}" target="_blank" rel="noopener noreferrer"
+                 class="shrink-0 inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg bg-ink text-white hover:bg-stone-700 transition">
+                <span>${b.urlLabel}</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==================== DETAILED PACKING CHECKLIST ====================
+    const PACKING_STORAGE_KEY = 'japan_winter_2027_packing_v2';
+
+    function loadPackingState() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(PACKING_STORAGE_KEY));
+        if (saved && typeof saved === 'object') return saved;
+      } catch (e) {}
+      // Default pre-checked item: canceled overlapping Hotel Aomori
+      return { 'pk-48-1': true };
+    }
+
+    function savePackingState(state) {
+      try {
+        localStorage.setItem(PACKING_STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function togglePackingItem(id) {
+      const state = loadPackingState();
+      state[id] = !state[id];
+      savePackingState(state);
+      updatePackingProgress();
+      if (packingFilter !== 'all') {
+        renderPackingList();
+      }
+    }
+
+    function setPackingFilter(mode) {
+      packingFilter = mode;
+      ['all', 'unchecked', 'checked'].forEach(m => {
+        const btn = document.getElementById(`pack-filter-${m}`);
+        if (m === mode) {
+          btn.classList.remove('bg-stone-100', 'text-muted');
+          btn.classList.add('bg-ink', 'text-white');
+        } else {
+          btn.classList.remove('bg-ink', 'text-white');
+          btn.classList.add('bg-stone-100', 'text-muted');
+        }
+      });
+      renderPackingList();
+    }
+
+    function togglePackingCat(catId) {
+      if (collapsedPackingCats.has(catId)) {
+        collapsedPackingCats.delete(catId);
+      } else {
+        collapsedPackingCats.add(catId);
+      }
+      renderPackingList();
+    }
+
+    function resetPackingChecklist() {
+      savePackingState({ 'pk-48-1': true });
+      renderPackingList();
+    }
+
+    function updatePackingProgress() {
+      const state = loadPackingState();
+      const total = packingCategories.reduce((sum, cat) => sum + cat.items.length, 0);
+      const checked = packingCategories.reduce((sum, cat) => {
+        return sum + cat.items.filter(i => state[i.id]).length;
+      }, 0);
+      const pct = total > 0 ? Math.round((checked / total) * 100) : 0;
+
+      document.getElementById('packing-progress-text').textContent = `${checked} / ${total}`;
+      document.getElementById('packing-progress-pct').textContent = `${pct}% READY`;
+      document.getElementById('packing-progress-bar').style.width = `${pct}%`;
+    }
+
+    function renderPackingList() {
+      const state = loadPackingState();
+      const keyword = (document.getElementById('packing-search')?.value || '').trim().toLowerCase();
+      const container = document.getElementById('packing-container');
+
+      const htmlParts = packingCategories.map(cat => {
+        const filteredItems = cat.items.filter(item => {
+          const isChecked = !!state[item.id];
+          if (packingFilter === 'checked' && !isChecked) return false;
+          if (packingFilter === 'unchecked' && isChecked) return false;
+          if (keyword && !item.text.toLowerCase().includes(keyword)) return false;
+          return true;
+        });
+
+        if (filteredItems.length === 0) return '';
+
+        const catCheckedCount = cat.items.filter(i => state[i.id]).length;
+        const isCollapsed = collapsedPackingCats.has(cat.id) && !keyword;
+
+        return `
+          <div class="editorial-card overflow-hidden">
+            <button onclick="togglePackingCat('${cat.id}')" class="w-full text-left px-4 py-3.5 bg-paper/70 hover:bg-stone-100/80 transition flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg bg-white border border-hairline flex items-center justify-center text-ink text-xs shrink-0">
+                  <i class="fa-solid ${cat.icon}"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif font-bold text-sm sm:text-base text-ink">${cat.title}</h3>
+                </div>
+              </div>
+              <div class="flex items-center gap-2.5 shrink-0">
+                <span class="font-mono text-xs px-2.5 py-0.5 rounded-full ${catCheckedCount === cat.items.length ? 'bg-emerald-100 text-emerald-800 font-semibold' : 'bg-stone-200/70 text-muted'}">
+                  ${catCheckedCount} / ${cat.items.length}
+                </span>
+                <i class="fa-solid fa-chevron-${isCollapsed ? 'down' : 'up'} text-xs text-muted"></i>
+              </div>
+            </button>
+
+            <div class="${isCollapsed ? 'hidden' : 'block'} p-4 divide-y divide-stone-100">
+              ${filteredItems.map(item => `
+                <div class="py-2.5 first:pt-0 last:pb-0">
+                  <input type="checkbox" id="${item.id}" class="custom-check hidden" ${state[item.id] ? 'checked' : ''} onchange="togglePackingItem('${item.id}')" />
+                  <label for="${item.id}" class="flex items-start gap-3 cursor-pointer select-none group">
+                    <span class="check-box w-4 h-4 mt-0.5 rounded border border-stone-400 bg-white group-hover:border-ink flex items-center justify-center text-[10px] transition shrink-0">
+                      <i class="fa-solid fa-check"></i>
+                    </span>
+                    <span class="check-text text-xs sm:text-sm text-ink leading-relaxed transition">${item.text}</span>
+                  </label>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).filter(Boolean);
+
+      container.innerHTML = htmlParts.length > 0
+        ? htmlParts.join('')
+        : `<div class="editorial-card p-8 text-center text-sm text-muted">找不到符合「${keyword}」的物品項目</div>`;
+
+      updatePackingProgress();
+    }
+
+    function exportPackingList() {
+      const state = loadPackingState();
+      const lines = ['【2027 冬季日本 9D8N（神戶・大阪・青森）攜帶物品清單】\n'];
+      packingCategories.forEach(cat => {
+        lines.push(`■ ${cat.title}`);
+        cat.items.forEach(item => {
+          lines.push(`${state[item.id] ? '[x]' : '[ ]'} ${item.text}`);
+        });
+        lines.push('');
+      });
+
+      const textArea = document.createElement('textarea');
+      textArea.value = lines.join('\n');
+      textArea.style.position = 'fixed';
+      textArea.style.opacity = '0';
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        const label = document.getElementById('export-btn-label');
+        label.textContent = '已複製到剪貼簿！';
+        setTimeout(() => { label.textContent = '複製清單'; }, 2000);
+      } catch (e) {}
+      document.body.removeChild(textArea);
+    }
+
+    // ==================== RENDER CURATED SPOTS ====================
+    function filterCurated(filterType) {
+      document.querySelectorAll('.curated-pill').forEach(btn => {
+        if (btn.dataset.filter === filterType) {
+          btn.classList.remove('bg-stone-100', 'text-muted', 'text-kobe', 'text-osaka', 'text-aomori');
+          btn.classList.add('bg-ink', 'text-white');
+        } else {
+          btn.classList.remove('bg-ink', 'text-white');
+          btn.classList.add('bg-stone-100');
+          if (btn.dataset.filter === 'kobe') btn.classList.add('text-kobe');
+          else if (btn.dataset.filter === 'osaka') btn.classList.add('text-osaka');
+          else if (btn.dataset.filter === 'aomori') btn.classList.add('text-aomori');
+          else btn.classList.add('text-muted');
+        }
+      });
+
+      const filtered = filterType === 'all'
+        ? curatedSpots
+        : curatedSpots.filter(s => s.category === filterType || s.city === filterType);
+
+      const grid = document.getElementById('curated-grid');
+      grid.innerHTML = filtered.map(spot => {
+        const colors = getRegionColors(spot.city);
+        return `
+          <div class="editorial-card p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-mono font-semibold px-2 py-0.5 rounded ${colors.soft} ${colors.text}">
+                  ${spot.cityLabel}
+                </span>
+                <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-stone-100 text-stone-700">
+                  ${spot.badge}
+                </span>
+              </div>
+              <h3 class="font-serif font-bold text-base text-ink">${spot.name}</h3>
+              <p class="text-xs text-muted mt-1.5 leading-relaxed">${spot.desc}</p>
+            </div>
+            <div class="mt-3.5 pt-2.5 border-t border-hairline flex justify-end">
+              <a href="${getMapsUrl(spot.query)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-mono font-medium ${colors.text} hover:underline">
+                <i class="fa-solid fa-map-pin"></i>
+                <span>在 Google Maps 開啟</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ==================== CURRENCY CONVERTER ====================
+    function convertCurrency(source) {
+      const rate = parseFloat(document.getElementById('exchange-rate').value) || 0.215;
+      const jpyEl = document.getElementById('jpy-input');
+      const twdEl = document.getElementById('twd-input');
+
+      if (source === 'jpy') {
+        const jpyVal = parseFloat(jpyEl.value);
+        twdEl.value = isNaN(jpyVal) ? '' : Math.round(jpyVal * rate);
+      } else {
+        const twdVal = parseFloat(twdEl.value);
+        jpyEl.value = isNaN(twdVal) ? '' : Math.round(twdVal / rate);
+      }
+    }
+
+    function setJpy(amount) {
+      document.getElementById('jpy-input').value = amount;
+      convertCurrency('jpy');
+    }
+
+    // ==================== BOOTSTRAP ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderOverviewMatrix();
+      renderDayPills();
+      renderItinerary();
+      filterBookings('all');
+      renderPackingList();
+      filterCurated('all');
+    });
+  </script>
+</body>
+</html>
